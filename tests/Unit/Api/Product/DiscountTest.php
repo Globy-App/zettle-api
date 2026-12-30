@@ -15,9 +15,9 @@ use Ramsey\Uuid\Uuid;
 final class DiscountTest extends TestCase
 {
     /**
-     * @test
-     * @dataProvider getDiscountData
      */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getDiscountData')]
     public function new(
         string $name,
         string $description,
@@ -50,7 +50,7 @@ final class DiscountTest extends TestCase
         $this->assertSame($name, $createData['name']);
     }
 
-    public function getDiscountData(): array
+    public static function getDiscountData(): array
     {
         return [
             [

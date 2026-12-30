@@ -19,8 +19,8 @@ use Ramsey\Uuid\Uuid;
 final class ImageClientTest extends AbstractClientTest
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function postImage_WithImageUrlUpload(): void
     {
         $organizationUuid = Uuid::uuid1();
@@ -39,9 +39,7 @@ final class ImageClientTest extends AbstractClientTest
         $financeClient->postImage($imageUploadRequest);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function postImage_WithImageFileUpload(): void
     {
         $organizationUuid = Uuid::uuid1();

@@ -14,8 +14,8 @@ use PHPUnit\Framework\TestCase;
 final class ImageCollectionTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function imageCollection(): void
     {
         $image1 = $this->getImageWithUuid('a.jpg');
@@ -42,9 +42,7 @@ final class ImageCollectionTest extends TestCase
         $this->assertFalse(array_key_exists($image2->getFilename(), $collection));
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function get(): void
     {
         $filename = 'test.jpg';

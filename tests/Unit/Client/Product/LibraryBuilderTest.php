@@ -20,8 +20,8 @@ use Ramsey\Uuid\UuidInterface;
 final class LibraryBuilderTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function createFromResponse(): void
     {
         $json = file_get_contents(__DIR__ . '/json-files/library.json');
@@ -52,9 +52,7 @@ final class LibraryBuilderTest extends TestCase
         $this->assertInstanceOf(DiscountCollection::class, $library->getDeletedDiscounts());
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function createFromResponseWithNullfromEventLogUuid(): void
     {
         $json = file_get_contents(__DIR__ . '/json-files/library-null-fromEventLogUuid.json');

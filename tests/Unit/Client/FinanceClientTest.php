@@ -22,8 +22,8 @@ use Ramsey\Uuid\Uuid;
 final class FinanceClientTest extends AbstractClientTest
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getAccountTransactions(): void
     {
         $accountTypeGroup =  AccountTypeGroup::LIQUID;
@@ -49,9 +49,7 @@ final class FinanceClientTest extends AbstractClientTest
         $financeClient->getAccountTransactions($accountTypeGroup, $start, $end);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getBalanceInfo(): void
     {
         $accountTypeGroup =  AccountTypeGroup::LIQUID;
@@ -78,9 +76,7 @@ final class FinanceClientTest extends AbstractClientTest
         $this->assertEquals($expectedBalance, $balance);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getPayoutInfo(): void
     {
         $organizationUuid = Uuid::uuid1();

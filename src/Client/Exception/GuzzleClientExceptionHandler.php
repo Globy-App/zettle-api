@@ -9,7 +9,7 @@ use GlobyApp\ZettleApi\Client\Exception\InvalidClient\InvalidClientIdException;
 use GlobyApp\ZettleApi\Client\Exception\InvalidGrant\InvalidUsernameOrPasswordException;
 use GlobyApp\ZettleApi\Client\Exception\InvalidGrant\TooManyFailedAttemptsException;
 use GuzzleHttp\Exception\ClientException;
-use GuzzleHttp\Exception\RequestException;
+use GuzzleHttp\Exception\ResponseException;
 
 final class GuzzleClientExceptionHandler
 {
@@ -23,7 +23,7 @@ final class GuzzleClientExceptionHandler
         throw new IzettleClientException($exception->getMessage());
     }
 
-    public static function handleRequestException(RequestException $exception): void
+    public static function handleRequestException(ResponseException $exception): void
     {
         $responseData = json_decode($exception->getResponse()->getBody()->getContents(), true);
         switch ($exception->getCode()) {

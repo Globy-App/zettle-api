@@ -16,8 +16,8 @@ use PHPUnit\Framework\TestCase;
 final class PurchaseHistoryBuilderTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function createFromResponse(): void
     {
         $data = [

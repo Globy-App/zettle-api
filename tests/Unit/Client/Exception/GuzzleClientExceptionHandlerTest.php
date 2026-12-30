@@ -14,7 +14,7 @@ use GlobyApp\ZettleApi\Client\Exception\InvalidGrantException;
 use GlobyApp\ZettleApi\Client\Exception\NotFoundException;
 use GlobyApp\ZettleApi\Tests\Unit\MockeryAssertionTrait;
 use GuzzleHttp\Exception\ClientException as GuzzleClientException;
-use GuzzleHttp\Exception\RequestException as GuzzleRequestException;
+use GuzzleHttp\Exception\ResponseException as GuzzleResponseException;
 use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\Psr7\Response;
 use Mockery;
@@ -30,11 +30,8 @@ final class GuzzleClientExceptionHandlerTest extends TestCase
 {
     use MockeryAssertionTrait;
 
-    /**
-     * @test
-     *
-     * @dataProvider getClientExceptions
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getClientExceptions')]
     public function handleClientException(GuzzleClientException $exception, string $expectedException): void
     {
         $this->expectException($expectedException);
@@ -44,45 +41,43 @@ final class GuzzleClientExceptionHandlerTest extends TestCase
     /**
      * @return GuzzleClientException[]
      */
-    public function getClientExceptions(): array
+    public static function getClientExceptions(): array
     {
         $guzzleException = new GuzzleClientException('', new Request('GET', 'https://example.com/'), new Response(503));
 
         return [
             'undefined' => [$guzzleException, ClientException::class],
-            'INCORRECT_PASSWORD_OR_USERNAME' => [$this->getClientException(400, 'invalid_grant', 'INCORRECT_PASSWORD_OR_USERNAME'), InvalidUsernameOrPasswordException::class],
-            'TOO_MANY_FAILED_ATTEMPTS' => [$this->getClientException(400, 'invalid_grant', 'TOO_MANY_FAILED_ATTEMPTS'), TooManyFailedAttemptsException::class],
-            'InvalidGrantException' => [$this->getClientException(400, 'invalid_grant', '[fallback]'), InvalidGrantException::class],
-            'Invalid client_id' => [$this->getClientException(400, 'invalid_client', 'Invalid client_id'), InvalidClientIdException::class],
-            'Invalid client' => [$this->getClientException(400, 'invalid_client', '[fallback]'), InvalidClientException::class],
-            'unauthorized_client' => [$this->getClientException(400, 'unauthorized_client', '[does not mather]'), InvalidClientException::class],
-            'InvalidClientException' => [$this->getClientException(400, 'fallback', '[does not mather]'), InvalidClientException::class],
+            'INCORRECT_PASSWORD_OR_USERNAME' => [self::getClientException(400, 'invalid_grant', 'INCORRECT_PASSWORD_OR_USERNAME'), InvalidUsernameOrPasswordException::class],
+            'TOO_MANY_FAILED_ATTEMPTS' => [self::getClientException(400, 'invalid_grant', 'TOO_MANY_FAILED_ATTEMPTS'), TooManyFailedAttemptsException::class],
+            'InvalidGrantException' => [self::getClientException(400, 'invalid_grant', '[fallback]'), InvalidGrantException::class],
+            'Invalid client_id' => [self::getClientException(400, 'invalid_client', 'Invalid client_id'), InvalidClientIdException::class],
+            'Invalid client' => [self::getClientException(400, 'invalid_client', '[fallback]'), InvalidClientException::class],
+            'unauthorized_client' => [self::getClientException(400, 'unauthorized_client', '[does not mather]'), InvalidClientException::class],
+            'InvalidClientException' => [self::getClientException(400, 'fallback', '[does not mather]'), InvalidClientException::class],
 
         ];
     }
 
-    /**
-     * @test
-     * @dataProvider getRequestExceptions
-     */
-    public function handleRequestException(GuzzleRequestException $exception, string $expectedException): void
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getRequestExceptions')]
+    public function handleRequestException(GuzzleResponseException $exception, string $expectedException): void
     {
         $this->expectException($expectedException);
         GuzzleClientExceptionHandler::handleRequestException($exception);
     }
 
     /**
-     * @return GuzzleRequestException[]
+     * @return GuzzleResponseException[]
      */
-    public function getRequestExceptions(): array
+    public static function getRequestExceptions(): array
     {
         return [
-            'undefined' => [$this->getRequestException(503, '[fallback]'), ClientException::class],
-            'not found' => [$this->getRequestException(404, 'not found'), NotFoundException::class],
+            'undefined' => [self::getRequestException(503, '[fallback]'), ClientException::class],
+            'not found' => [self::getRequestException(404, 'not found'), NotFoundException::class],
         ];
     }
 
-    private function getClientException(int $code, string $error, string $errorDescription): GuzzleClientException
+    private static function getClientException(int $code, string $error, string $errorDescription): GuzzleClientException
     {
         /** @var RequestInterface|MockInterface $request */
         $request = new Request('GET', 'https://example.com/');
@@ -94,16 +89,16 @@ final class GuzzleClientExceptionHandlerTest extends TestCase
         return new GuzzleClientException('', $request, $response);
     }
 
-    private function getRequestException(int $code, string $developerMessage): GuzzleRequestException
+    private static function getRequestException(int $code, string $developerMessage): GuzzleResponseException
     {
         /** @var RequestInterface|MockInterface $request */
         $request = Mockery::mock(RequestInterface::class);
-        $response = $this->getResponse($code, ['developerMessage' => $developerMessage]);
+        $response = self::getResponse($code, ['developerMessage' => $developerMessage]);
 
-        return new GuzzleRequestException('', $request, $response);
+        return new GuzzleResponseException('', $request, $response);
     }
 
-    private function getResponse(int $code, array $returnData): ResponseInterface
+    private static function getResponse(int $code, array $returnData): ResponseInterface
     {
         return new Response($code, [], json_encode($returnData));
     }

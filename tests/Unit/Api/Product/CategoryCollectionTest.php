@@ -15,8 +15,8 @@ use Ramsey\Uuid\Uuid;
 final class CategoryCollectionTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function categoryCollection(): void
     {
         $category1 = $this->getCategoryWithUuid((string) Uuid::uuid1());

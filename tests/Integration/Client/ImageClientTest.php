@@ -14,8 +14,8 @@ use GlobyApp\ZettleApi\IzettleClientFactory;
 final class ImageClientTest extends AbstractClientTest
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getPurchaseHistory(): void
     {
         $json = file_get_contents(__DIR__ . '/files/ImageClient/postImage.json');

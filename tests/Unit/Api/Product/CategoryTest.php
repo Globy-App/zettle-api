@@ -14,8 +14,8 @@ use Ramsey\Uuid\Uuid;
 final class CategoryTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function new(): void
     {
         $name = 'name';

@@ -16,8 +16,8 @@ use PHPUnit\Framework\TestCase;
 final class ProductBuilderTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function parseArray(): void
     {
         $data = $this->getProductData();

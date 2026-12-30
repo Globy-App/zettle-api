@@ -14,8 +14,8 @@ use GlobyApp\ZettleApi\IzettleClientFactory;
 final class FinanceClientTest extends AbstractClientTest
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getAccountTransactions(): void
     {
         $json = file_get_contents(__DIR__ . '/files/FinanceClient/getAccountTransactions.json');
@@ -38,9 +38,7 @@ final class FinanceClientTest extends AbstractClientTest
         }
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getBalanceInfo(): void
     {
         $json = file_get_contents(__DIR__ . '/files/FinanceClient/getBalanceInfo.json');
@@ -55,9 +53,7 @@ final class FinanceClientTest extends AbstractClientTest
         $this->assertSame($data['totalBalance'], (int) $balance->getAmount());
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getPayoutInfo(): void
     {
         $json = file_get_contents(__DIR__ . '/files/FinanceClient/getPayoutInfo.json');

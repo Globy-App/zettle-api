@@ -25,8 +25,8 @@ use Ramsey\Uuid\Uuid;
 final class PurchaseClientTest extends AbstractClientTest
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getPurchaseHistory(): void
     {
         $data = ['getPurchaseHistoryTest'];
@@ -39,9 +39,7 @@ final class PurchaseClientTest extends AbstractClientTest
         $purchaseClient->getPurchaseHistory();
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getPurchase(): void
     {
         $purchaseUuid = Uuid::uuid1();

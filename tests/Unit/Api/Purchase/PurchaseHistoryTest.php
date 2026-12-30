@@ -20,8 +20,8 @@ use stdClass;
 final class PurchaseHistoryTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function purchaseHistory(): void
     {
         $initialPurchases = 2;

@@ -19,9 +19,9 @@ use Ramsey\Uuid\Uuid;
 final class ProductTest extends TestCase
 {
     /**
-     * @test
-     * @dataProvider getDiscountData
      */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getDiscountData')]
     public function new(
         string $name,
         string $description,
@@ -47,9 +47,7 @@ final class ProductTest extends TestCase
         $this->assertSame($externalReference, $createData['externalReference']);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function cantCreateProductWithoutVariant(): void
     {
         $product =  Product::new(
@@ -65,7 +63,7 @@ final class ProductTest extends TestCase
         $product->getPostBodyData();
     }
 
-    public function getDiscountData(): array
+    public static function getDiscountData(): array
     {
         return [
             [

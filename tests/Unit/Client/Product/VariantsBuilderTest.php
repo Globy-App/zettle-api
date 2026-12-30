@@ -17,9 +17,9 @@ use Ramsey\Uuid\Uuid;
 final class VariantsBuilderTest extends TestCase
 {
     /**
-     * @test
-     * @dataProvider getVariantArrayData
      */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getVariantArrayData')]
     public function buildFromArray(array $data): void
     {
         $builder = new VariantBuilder();
@@ -54,7 +54,7 @@ final class VariantsBuilderTest extends TestCase
         }
     }
 
-    public function getVariantArrayData(): array
+    public static function getVariantArrayData(): array
     {
         return [
             'single variant' => [

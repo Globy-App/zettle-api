@@ -14,9 +14,9 @@ use PHPUnit\Framework\TestCase;
 final class ApiScopeTest extends TestCase
 {
     /**
-     * @test
-     * @dataProvider getRights
      */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getRights')]
     public function setFinancesScope(Rights $rights): void
     {
         $apiScope = new ApiScope();
@@ -26,10 +26,8 @@ final class ApiScopeTest extends TestCase
         $this->assertStringContainsString('FINANCE', $apiScope->getUrlParameters());
     }
 
-    /**
-     * @test
-     * @dataProvider getRights
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getRights')]
     public function setPurchaseScope(Rights $rights): void
     {
         $apiScope = new ApiScope();
@@ -39,10 +37,8 @@ final class ApiScopeTest extends TestCase
         $this->assertStringContainsString('PURCHASE', $apiScope->getUrlParameters());
     }
 
-    /**
-     * @test
-     * @dataProvider getRights
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getRights')]
     public function setProductScope(Rights $rights): void
     {
         $apiScope = new ApiScope();
@@ -52,10 +48,8 @@ final class ApiScopeTest extends TestCase
         $this->assertStringContainsString('PRODUCT', $apiScope->getUrlParameters());
     }
 
-    /**
-     * @test
-     * @dataProvider getRights
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getRights')]
     public function setInventoryScope(Rights $rights): void
     {
         $apiScope = new ApiScope();
@@ -65,10 +59,8 @@ final class ApiScopeTest extends TestCase
         $this->assertStringContainsString('INVENTORY', $apiScope->getUrlParameters());
     }
 
-    /**
-     * @test
-     * @dataProvider getRights
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getRights')]
     public function setImageScope(Rights $rights): void
     {
         $apiScope = new ApiScope();
@@ -78,7 +70,7 @@ final class ApiScopeTest extends TestCase
         $this->assertStringContainsString('IMAGE', $apiScope->getUrlParameters());
     }
 
-    public function getRights(): array
+    public static function getRights(): array
     {
         $rights = [];
         foreach (Rights::cases() as $right) {

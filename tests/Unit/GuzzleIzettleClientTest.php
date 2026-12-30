@@ -34,8 +34,8 @@ final class GuzzleIzettleClientTest extends TestCase
     public const CLIENT_SECRET = 'clientSecret';
 
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function authoriseUserLogin(): void
     {
         $redirectUrl = 'example.com';
@@ -53,9 +53,7 @@ final class GuzzleIzettleClientTest extends TestCase
         $this->assertSame($expectedUrl, $authoriseUserLoginUrl);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getAccessTokenFromUserLogin(): void
     {
         $accessToken = 'accessToken';
@@ -99,9 +97,7 @@ final class GuzzleIzettleClientTest extends TestCase
         );
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getAccessTokenFromApiTokenAssertion(): void
     {
         $accessToken = 'accessToken';
@@ -140,9 +136,7 @@ final class GuzzleIzettleClientTest extends TestCase
         );
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function refreshAccessToken(): void
     {
         $oldAccessToken = new AccessToken('accessToken', new DateTimeImmutable(), 'refreshToken');
@@ -189,10 +183,8 @@ final class GuzzleIzettleClientTest extends TestCase
         $accessTokenFactory->refreshAccessToken($fixedToken);
     }
 
-    /**
-     * @test
-     * @dataProvider getGetData
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getGetData')]
     public function get($url, $queryParameters): void
     {
         $options = [
@@ -210,7 +202,7 @@ final class GuzzleIzettleClientTest extends TestCase
         $izettleClient->get($url, $queryParameters);
     }
 
-    public function getGetData(): array
+    public static function getGetData(): array
     {
         return [
             ['example.com', null],
@@ -219,10 +211,8 @@ final class GuzzleIzettleClientTest extends TestCase
         ];
     }
 
-    /**
-     * @test
-     * @dataProvider getPostData
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getPostData')]
     public function post($url, IzettlePostable $data): void
     {
         $options = [
@@ -242,7 +232,7 @@ final class GuzzleIzettleClientTest extends TestCase
         $izettleClient->post($url, $data);
     }
 
-    public function getPostData(): array
+    public static function getPostData(): array
     {
         $postable = Mockery::mock(IzettlePostable::class);
         $postable->shouldReceive('getPostBodyData')->once();
@@ -253,10 +243,8 @@ final class GuzzleIzettleClientTest extends TestCase
         ];
     }
 
-    /**
-     * @test
-     * @dataProvider getPutData
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getPutData')]
     public function put($url, $data): void
     {
         $options = [
@@ -276,7 +264,7 @@ final class GuzzleIzettleClientTest extends TestCase
         $izettleClient->put($url, $data);
     }
 
-    public function getPutData(): array
+    public static function getPutData(): array
     {
         return [
             ['example.com/account', json_encode(['name' => 'John Doe'])],
@@ -284,10 +272,8 @@ final class GuzzleIzettleClientTest extends TestCase
         ];
     }
 
-    /**
-     * @test
-     * @dataProvider getDeleteData
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getDeleteData')]
     public function delete($url): void
     {
         $options = [
@@ -304,16 +290,14 @@ final class GuzzleIzettleClientTest extends TestCase
         $izettleClient->delete($url);
     }
 
-    public function getDeleteData(): array
+    public static function getDeleteData(): array
     {
         return [
             ['example.com/delete/some-product/1'],
         ];
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getJson(): void
     {
         $data = 'getJsonTest';
@@ -331,9 +315,7 @@ final class GuzzleIzettleClientTest extends TestCase
         $this->assertSame($data, $returnedData);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function validateAccessToken(): void
     {
         $invalidAccessToken = new AccessToken('', new DateTimeImmutable('-1 day'), '');

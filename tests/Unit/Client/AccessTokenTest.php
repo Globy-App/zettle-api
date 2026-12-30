@@ -14,8 +14,8 @@ use PHPUnit\Framework\TestCase;
 final class AccessTokenTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function isExpired(): void
     {
         $accessToken = new AccessToken('', new DateTimeImmutable(), '');

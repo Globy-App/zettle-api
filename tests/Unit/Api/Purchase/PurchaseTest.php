@@ -17,8 +17,8 @@ use Ramsey\Uuid\Uuid;
 final class PurchaseTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function purchase(): void
     {
         $products = ['products'];

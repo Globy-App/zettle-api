@@ -13,8 +13,8 @@ use PHPUnit\Framework\TestCase;
 final class ImageUrlUploadTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function productImageUpload_withURL(): void
     {
         $imageUrl = 'https://example.com/image.png';

@@ -22,9 +22,9 @@ use PHPUnit\Framework\TestCase;
 final class ProductBuilderTest extends TestCase
 {
     /**
-     * @test
-     * @dataProvider getProductJsonData
      */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getProductJsonData')]
     public function buildFromJson($json, $data): void
     {
         $categoryBuilderMock =  Mockery::mock(CategoryBuilderInterface::class);
@@ -60,10 +60,8 @@ final class ProductBuilderTest extends TestCase
         }
     }
 
-    /**
-     * @test
-     * @dataProvider getProductArrayData
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getProductArrayData')]
     public function buildFromArray($data): void
     {
         $categoryBuilderMock =  Mockery::mock(CategoryBuilderInterface::class);
@@ -101,23 +99,23 @@ final class ProductBuilderTest extends TestCase
         }
     }
 
-    public function getProductJsonData(): array
+    public static function getProductJsonData(): array
     {
         return [
-            'single' => $this->getDataFromFile('single-product.json'),
-            'multiple' => $this->getDataFromFile('multiple-product.json'),
+            'single' => self::getDataFromFile('single-product.json'),
+            'multiple' => self::getDataFromFile('multiple-product.json'),
         ];
     }
 
-    public function getProductArrayData(): array
+    public static function getProductArrayData(): array
     {
         return [
-            'single' => [$this->getDataFromFile('single-product.json')[1]],
-            'multiple' => [$this->getDataFromFile('multiple-product.json')[1]],
+            'single' => [self::getDataFromFile('single-product.json')[1]],
+            'multiple' => [self::getDataFromFile('multiple-product.json')[1]],
         ];
     }
 
-    private function getDataFromFile($filename): array
+    private static function getDataFromFile($filename): array
     {
         $singleProductJson = file_get_contents(__DIR__ . '/json-files/' . $filename);
         $singleProductArray = json_decode($singleProductJson, true);

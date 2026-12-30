@@ -14,9 +14,9 @@ use PHPUnit\Framework\TestCase;
 final class CoordinatesBuilderTest extends TestCase
 {
     /**
-     * @test
-     * @dataProvider getCoordinates
      */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getCoordinates')]
     public function parse(float $latitude, float $longitude, float $accuracyMeters): void
     {
         $data = [
@@ -34,7 +34,7 @@ final class CoordinatesBuilderTest extends TestCase
         $this->assertSame($accuracyMeters, $coordinate->getAccuracyMeters());
     }
 
-    public function getCoordinates(): array
+    public static function getCoordinates(): array
     {
         return [
             'Almere Poort, The Netherlands' => [52.3504547, 5.1511458, 10],

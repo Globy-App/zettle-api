@@ -20,8 +20,8 @@ use PHPUnit\Framework\TestCase;
 final class GuzzleIzettleClientTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getAccessTokenFromUserLogin_WrongCredentials(): void
     {
         $this->expectException(InvalidUsernameOrPasswordException::class);

@@ -15,8 +15,8 @@ use PHPUnit\Framework\TestCase;
 final class DiscountCollectionTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function discountCollection(): void
     {
         $discount1 = $this->getDiscountWithUuid();

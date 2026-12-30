@@ -16,8 +16,8 @@ use GlobyApp\ZettleApi\IzettleClientFactory;
 final class ProductClientTest extends AbstractClientTest
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getCategories(): void
     {
         $json = file_get_contents(__DIR__ . '/files/ProductClient/getCategories.json');
@@ -38,9 +38,7 @@ final class ProductClientTest extends AbstractClientTest
         }
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getDiscounts(): void
     {
         $json = file_get_contents(__DIR__ . '/files/ProductClient/getDiscounts.json');
@@ -69,9 +67,7 @@ final class ProductClientTest extends AbstractClientTest
         }
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getLibrary(): void
     {
         $json = file_get_contents(__DIR__ . '/files/ProductClient/getLibrary.json');
@@ -90,9 +86,7 @@ final class ProductClientTest extends AbstractClientTest
         $this->assertEquals(count($data['deletedDiscounts']), count($library->getDeletedDiscounts()->getAll()));
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getProducts(): void
     {
         $json = file_get_contents(__DIR__ . '/files/ProductClient/getProducts.json');

@@ -17,8 +17,8 @@ use Ramsey\Uuid\UuidInterface;
 final class VariantCollectionTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function variantCollection(): void
     {
         $variant1 = $this->getVariantWithUuid();

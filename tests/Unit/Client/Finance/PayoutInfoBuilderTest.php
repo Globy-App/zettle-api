@@ -13,8 +13,8 @@ use PHPUnit\Framework\TestCase;
 final class PayoutInfoBuilderTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function buildFromJson(): void
     {
         $json = file_get_contents(__DIR__ . '/json-files/payout-info.json');

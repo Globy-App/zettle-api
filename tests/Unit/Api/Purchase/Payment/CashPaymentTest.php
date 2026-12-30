@@ -15,9 +15,9 @@ use Ramsey\Uuid\Uuid;
 final class CashPaymentTest extends TestCase
 {
     /**
-     * @test
-     * @dataProvider getAmounts
      */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getAmounts')]
     public function changedAmount($shouldPay, $payed): void
     {
         $shouldReceiveChange = ($payed - $shouldPay);
@@ -27,7 +27,7 @@ final class CashPaymentTest extends TestCase
         $this->assertSame($shouldReceiveChange, (int) $payment->getChangeAmount()->getAmount());
     }
 
-    public function getAmounts(): array
+    public static function getAmounts(): array
     {
         return [
             'positive 1' => [200, 500],

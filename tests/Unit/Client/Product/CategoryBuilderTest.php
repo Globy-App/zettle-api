@@ -17,9 +17,9 @@ use Ramsey\Uuid\Uuid;
 final class CategoryBuilderTest extends TestCase
 {
     /**
-     * @test
-     * @dataProvider getProductJson
      */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getProductJson')]
     public function buildFromJson(string $json): void
     {
         $builder = new CategoryBuilder();
@@ -37,10 +37,8 @@ final class CategoryBuilderTest extends TestCase
         }
     }
 
-    /**
-     * @test
-     * @dataProvider getCategoryArrayData
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getCategoryArrayData')]
     public function buildFromArray(array $data): void
     {
         $builder = new CategoryBuilder();
@@ -61,7 +59,7 @@ final class CategoryBuilderTest extends TestCase
         }
     }
 
-    public function getProductJson(): array
+    public static function getProductJson(): array
     {
         $data = [[
             'uuid' => (string) Uuid::uuid1(),
@@ -77,7 +75,7 @@ final class CategoryBuilderTest extends TestCase
         ];
     }
 
-    public function getCategoryArrayData(): array
+    public static function getCategoryArrayData(): array
     {
         return [
             'Single Category' => [

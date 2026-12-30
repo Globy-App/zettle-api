@@ -20,8 +20,8 @@ use PHPUnit\Framework\TestCase;
 final class DiscountBuilderTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function buildFromJsonSingle(): void
     {
         $json = file_get_contents(__DIR__ . '/json-files/single-discount.json');
@@ -53,9 +53,7 @@ final class DiscountBuilderTest extends TestCase
         }
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function buildFromJsonMultiple(): void
     {
         $json = file_get_contents(__DIR__ . '/json-files/multiple-discount.json');
@@ -90,9 +88,7 @@ final class DiscountBuilderTest extends TestCase
         }
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function buildFromArray(): void
     {
         $json = file_get_contents(__DIR__ . '/json-files/multiple-discount.json');

@@ -13,8 +13,8 @@ use PHPUnit\Framework\TestCase;
 final class ImageTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function image(): void
     {
         $filename = 'image.jpg';

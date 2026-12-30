@@ -17,8 +17,8 @@ use PHPUnit\Framework\TestCase;
 final class ProductCollectionTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function productCollection(): void
     {
         $product1 = $this->getProductWithUuid();
