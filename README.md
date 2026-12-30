@@ -2,11 +2,9 @@ Zettle by PayPal API
 ====================
 The Zettle by PayPal API provides a simple integration of the [Zettle by PayPal API][zettleapi] for your PHP project.
 
-[![Build Status](https://travis-ci.org/Globy-App/zettle-api.svg?branch=master)](https://travis-ci.org/Globy-App/zettle-api)
-[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/Globy-App/zettle-api/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/Globy-App/zettle-api/?branch=master)
-[![Code Coverage](https://scrutinizer-ci.com/g/Globy-App/zettle-api/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/Globy-App/zettle-api/?branch=master)
-[![Latest Stable Version](https://poser.pugx.org/globyapp/zettle-api/v/stable)](https://packagist.org/packages/globyapp/zettle-api)
-[![License](https://poser.pugx.org/globyapp/zettle-api/license)](https://packagist.org/packages/globyapp/zettle-api)
+[![GitHub Actions](https://github.com/Globy-App/zettle-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Globy-App/zettle-api/actions/workflows/ci.yml)
+[![Latest GitHub tag](https://img.shields.io/github/v/tag/Globy-App/zettle-api)](https://github.com/Globy-App/zettle-api/tags)
+[![License](https://img.shields.io/github/license/Globy-App/zettle-api)](https://github.com/Globy-App/zettle-api/blob/main/LICENSE)
 
 Installation
 ------------
