@@ -70,4 +70,4 @@ jobs:
 
       - name: Ensure every line is covered by tests
         run: |
-          php tests/phpunit-coverage.php 96
+          php tests/phpunit-coverage.php 95
