@@ -75,7 +75,7 @@ If you're using the enums, make sure you replace calls to `get` with an instance
 Credits
 -------
 
-iZettle Api has been developed by [LauLaman][LauLaman].
+iZettle Api has been developed by [LauLaman][LauLaman] and forked by Globy to keep maintaining it.
 
 [zettleapi]: https://developer.zettle.com/docs/api
 [LauLaman]: https://github.com/LauLaman
