@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client\Product;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client\Product;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\ImageCollection;
-use LauLamanApps\IzettleApi\API\Product\CategoryCollection;
-use LauLamanApps\IzettleApi\API\Product\Product;
-use LauLamanApps\IzettleApi\API\Product\VariantCollection;
-use LauLamanApps\IzettleApi\Client\Product\CategoryBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Product\ProductBuilder;
-use LauLamanApps\IzettleApi\Client\Product\VariantBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Universal\ImageBuilderInterface;
+use GlobyApp\ZettleApi\API\ImageCollection;
+use GlobyApp\ZettleApi\API\Product\CategoryCollection;
+use GlobyApp\ZettleApi\API\Product\Product;
+use GlobyApp\ZettleApi\API\Product\VariantCollection;
+use GlobyApp\ZettleApi\Client\Product\CategoryBuilderInterface;
+use GlobyApp\ZettleApi\Client\Product\ProductBuilder;
+use GlobyApp\ZettleApi\Client\Product\VariantBuilderInterface;
+use GlobyApp\ZettleApi\Client\Universal\ImageBuilderInterface;
 use Mockery;
 use PHPUnit\Framework\TestCase;
 

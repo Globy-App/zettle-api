@@ -2,9 +2,7 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\ApiScope;
-
-use Werkspot\Enum\AbstractEnum;
+namespace GlobyApp\ZettleApi\Client\ApiScope;
 
 enum Rights: string
 {

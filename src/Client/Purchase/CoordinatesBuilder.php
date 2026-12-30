@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Purchase;
+namespace GlobyApp\ZettleApi\Client\Purchase;
 
-use LauLamanApps\IzettleApi\API\Purchase\Coordinates;
+use GlobyApp\ZettleApi\API\Purchase\Coordinates;
 
 final class CoordinatesBuilder implements CoordinatesBuilderInterface
 {

@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Integration;
+namespace GlobyApp\ZettleApi\Tests\Integration;
 
+use GlobyApp\ZettleApi\Client\Exception\InvalidGrant\InvalidUsernameOrPasswordException;
+use GlobyApp\ZettleApi\GuzzleIzettleClient;
 use GuzzleHttp\Client as GuzzleClient;
 use GuzzleHttp\Exception\ClientException;
 use GuzzleHttp\Handler\MockHandler;
 use GuzzleHttp\HandlerStack;
 use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\Psr7\Response;
-use LauLamanApps\IzettleApi\Client\Exception\InvalidGrant\InvalidUsernameOrPasswordException;
-use LauLamanApps\IzettleApi\GuzzleIzettleClient;
 use PHPUnit\Framework\TestCase;
 
 /**

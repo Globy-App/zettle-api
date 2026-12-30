@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Product;
+namespace GlobyApp\ZettleApi\Client\Product;
 
-use LauLamanApps\IzettleApi\API\Product\DiscountCollection;
-use LauLamanApps\IzettleApi\Client\Universal\BuilderInterface;
+use GlobyApp\ZettleApi\API\Product\DiscountCollection;
+use GlobyApp\ZettleApi\Client\Universal\BuilderInterface;
 
 interface DiscountBuilderInterface extends BuilderInterface
 {

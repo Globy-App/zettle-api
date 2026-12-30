@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Integration\Client;
+namespace GlobyApp\ZettleApi\Tests\Integration\Client;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\Purchase\AbstractPayment;
-use LauLamanApps\IzettleApi\API\Purchase\Payment\CardPayment;
-use LauLamanApps\IzettleApi\API\Purchase\Payment\CashPayment;
-use LauLamanApps\IzettleApi\API\Purchase\Product;
-use LauLamanApps\IzettleApi\API\Purchase\Purchase;
-use LauLamanApps\IzettleApi\API\Purchase\PurchaseHistory;
-use LauLamanApps\IzettleApi\Client\Purchase\Exception\PurchaseNotFoundException;
-use LauLamanApps\IzettleApi\IzettleClientFactory;
+use GlobyApp\ZettleApi\API\Purchase\AbstractPayment;
+use GlobyApp\ZettleApi\API\Purchase\Payment\CardPayment;
+use GlobyApp\ZettleApi\API\Purchase\Payment\CashPayment;
+use GlobyApp\ZettleApi\API\Purchase\Product;
+use GlobyApp\ZettleApi\API\Purchase\Purchase;
+use GlobyApp\ZettleApi\API\Purchase\PurchaseHistory;
+use GlobyApp\ZettleApi\Client\Purchase\Exception\PurchaseNotFoundException;
+use GlobyApp\ZettleApi\IzettleClientFactory;
 use Ramsey\Uuid\Uuid;
 
 /**

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Exception\InvalidGrant;
+namespace GlobyApp\ZettleApi\Client\Exception\InvalidGrant;
 
-use LauLamanApps\IzettleApi\Client\Exception\InvalidGrantException;
+use GlobyApp\ZettleApi\Client\Exception\InvalidGrantException;
 
 final class InvalidUsernameOrPasswordException extends InvalidGrantException
 {

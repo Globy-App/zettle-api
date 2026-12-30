@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client;
 
-use LauLamanApps\IzettleApi\API\Image;
-use LauLamanApps\IzettleApi\Client\Image\ImageFileUpload;
-use LauLamanApps\IzettleApi\Client\Image\ImageUrlUpload;
-use LauLamanApps\IzettleApi\Client\ImageClient;
-use LauLamanApps\IzettleApi\Client\Universal\ImageBuilderInterface;
+use GlobyApp\ZettleApi\API\Image;
+use GlobyApp\ZettleApi\Client\Image\ImageFileUpload;
+use GlobyApp\ZettleApi\Client\Image\ImageUrlUpload;
+use GlobyApp\ZettleApi\Client\ImageClient;
+use GlobyApp\ZettleApi\Client\Universal\ImageBuilderInterface;
 use Mockery;
 use Mockery\MockInterface;
 use Ramsey\Uuid\Uuid;

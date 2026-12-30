@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Integration\Client;
+namespace GlobyApp\ZettleApi\Tests\Integration\Client;
 
-use LauLamanApps\IzettleApi\API\Image;
-use LauLamanApps\IzettleApi\Client\Image\ImageUrlUpload;
-use LauLamanApps\IzettleApi\IzettleClientFactory;
+use GlobyApp\ZettleApi\API\Image;
+use GlobyApp\ZettleApi\Client\Image\ImageUrlUpload;
+use GlobyApp\ZettleApi\IzettleClientFactory;
 
 /**
  * @medium

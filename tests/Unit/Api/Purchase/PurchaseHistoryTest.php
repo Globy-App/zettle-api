@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Api\Purchase;
+namespace GlobyApp\ZettleApi\Tests\Unit\Api\Purchase;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\Purchase\Purchase;
-use LauLamanApps\IzettleApi\API\Purchase\PurchaseHistory;
-use LauLamanApps\IzettleApi\API\Purchase\User;
+use GlobyApp\ZettleApi\API\Purchase\Purchase;
+use GlobyApp\ZettleApi\API\Purchase\PurchaseHistory;
+use GlobyApp\ZettleApi\API\Purchase\User;
 use Mockery;
 use Money\Money;
 use PHPUnit\Framework\TestCase;

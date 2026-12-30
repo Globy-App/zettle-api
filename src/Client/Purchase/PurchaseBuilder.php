@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Purchase;
+namespace GlobyApp\ZettleApi\Client\Purchase;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\Purchase\Coordinates;
-use LauLamanApps\IzettleApi\API\Purchase\Purchase;
-use LauLamanApps\IzettleApi\API\Purchase\PurchaseHistory;
-use LauLamanApps\IzettleApi\API\Purchase\User;
+use GlobyApp\ZettleApi\API\Purchase\Coordinates;
+use GlobyApp\ZettleApi\API\Purchase\Purchase;
+use GlobyApp\ZettleApi\API\Purchase\PurchaseHistory;
+use GlobyApp\ZettleApi\API\Purchase\User;
 use Money\Currency;
 use Money\Money;
 use Ramsey\Uuid\Uuid;

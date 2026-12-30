@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Product;
+namespace GlobyApp\ZettleApi\Client\Product;
 
-use LauLamanApps\IzettleApi\API\Product\Category;
-use LauLamanApps\IzettleApi\API\Product\CategoryCollection;
-use LauLamanApps\IzettleApi\Client\Universal\BuilderInterface;
+use GlobyApp\ZettleApi\API\Product\Category;
+use GlobyApp\ZettleApi\API\Product\CategoryCollection;
+use GlobyApp\ZettleApi\Client\Universal\BuilderInterface;
 
 interface CategoryBuilderInterface extends BuilderInterface
 {

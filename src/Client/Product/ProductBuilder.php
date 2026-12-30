@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Product;
+namespace GlobyApp\ZettleApi\Client\Product;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\Product\Product;
-use LauLamanApps\IzettleApi\API\Product\ProductCollection;
-use LauLamanApps\IzettleApi\Client\Universal\ImageBuilderInterface;
+use GlobyApp\ZettleApi\API\Product\Product;
+use GlobyApp\ZettleApi\API\Product\ProductCollection;
+use GlobyApp\ZettleApi\Client\Universal\ImageBuilderInterface;
 use Ramsey\Uuid\Uuid;
 
 final class ProductBuilder implements ProductBuilderInterface

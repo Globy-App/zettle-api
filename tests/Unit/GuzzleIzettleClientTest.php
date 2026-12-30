@@ -2,21 +2,21 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit;
+namespace GlobyApp\ZettleApi\Tests\Unit;
 
 use DateTime;
 use DateTimeImmutable;
+use GlobyApp\ZettleApi\API\Universal\IzettlePostable;
+use GlobyApp\ZettleApi\Client\AccessToken;
+use GlobyApp\ZettleApi\Client\ApiScope;
+use GlobyApp\ZettleApi\Client\Exception\AccessTokenExpiredException;
+use GlobyApp\ZettleApi\Client\Exception\AccessTokenNotRefreshableException;
+use GlobyApp\ZettleApi\GuzzleIzettleClient;
 use GuzzleHttp\Client as GuzzleClient;
 use GuzzleHttp\ClientInterface as GuzzleClientInterface;
 use GuzzleHttp\Handler\MockHandler;
 use GuzzleHttp\HandlerStack;
 use GuzzleHttp\Psr7\Response;
-use LauLamanApps\IzettleApi\API\Universal\IzettlePostable;
-use LauLamanApps\IzettleApi\Client\AccessToken;
-use LauLamanApps\IzettleApi\Client\ApiScope;
-use LauLamanApps\IzettleApi\Client\Exception\AccessTokenExpiredException;
-use LauLamanApps\IzettleApi\Client\Exception\AccessTokenNotRefreshableException;
-use LauLamanApps\IzettleApi\GuzzleIzettleClient;
 use Mockery;
 use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\ResponseInterface;

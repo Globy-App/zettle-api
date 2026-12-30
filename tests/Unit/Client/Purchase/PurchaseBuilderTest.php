@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client\Purchase;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client\Purchase;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\Purchase\Coordinates;
-use LauLamanApps\IzettleApi\API\Purchase\Purchase;
-use LauLamanApps\IzettleApi\Client\Purchase\CoordinatesBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Purchase\PaymentBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Purchase\ProductBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Purchase\PurchaseBuilder;
-use LauLamanApps\IzettleApi\Client\Purchase\VatBuilderInterface;
+use GlobyApp\ZettleApi\API\Purchase\Coordinates;
+use GlobyApp\ZettleApi\API\Purchase\Purchase;
+use GlobyApp\ZettleApi\Client\Purchase\CoordinatesBuilderInterface;
+use GlobyApp\ZettleApi\Client\Purchase\PaymentBuilderInterface;
+use GlobyApp\ZettleApi\Client\Purchase\ProductBuilderInterface;
+use GlobyApp\ZettleApi\Client\Purchase\PurchaseBuilder;
+use GlobyApp\ZettleApi\Client\Purchase\VatBuilderInterface;
 use Mockery;
 use Money\Currency;
 use PHPUnit\Framework\TestCase;

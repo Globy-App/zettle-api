@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\Purchase\Purchase;
-use LauLamanApps\IzettleApi\API\Purchase\PurchaseHistory;
-use LauLamanApps\IzettleApi\API\Purchase\User;
-use LauLamanApps\IzettleApi\Client\Purchase\PurchaseBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Purchase\PurchaseHistoryBuilderInterface;
-use LauLamanApps\IzettleApi\Client\PurchaseClient;
-use LauLamanApps\IzettleApi\IzettleClientInterface;
-use LauLamanApps\IzettleApi\Tests\Unit\MockeryAssertionTrait;
+use GlobyApp\ZettleApi\API\Purchase\Purchase;
+use GlobyApp\ZettleApi\API\Purchase\PurchaseHistory;
+use GlobyApp\ZettleApi\API\Purchase\User;
+use GlobyApp\ZettleApi\Client\Purchase\PurchaseBuilderInterface;
+use GlobyApp\ZettleApi\Client\Purchase\PurchaseHistoryBuilderInterface;
+use GlobyApp\ZettleApi\Client\PurchaseClient;
+use GlobyApp\ZettleApi\IzettleClientInterface;
+use GlobyApp\ZettleApi\Tests\Unit\MockeryAssertionTrait;
 use Mockery;
 use Money\Money;
 use PHPUnit\Framework\TestCase;

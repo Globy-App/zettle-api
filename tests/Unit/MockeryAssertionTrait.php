@@ -2,9 +2,8 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit;
+namespace GlobyApp\ZettleApi\Tests\Unit;
 
-use Exception;
 use Mockery;
 
 trait MockeryAssertionTrait

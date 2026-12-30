@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Product;
+namespace GlobyApp\ZettleApi\Client\Product;
 
-use LauLamanApps\IzettleApi\API\Product\Library;
+use GlobyApp\ZettleApi\API\Product\Library;
 use Psr\Http\Message\ResponseInterface;
 use Ramsey\Uuid\Uuid;
 

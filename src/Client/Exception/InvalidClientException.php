@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Exception;
+namespace GlobyApp\ZettleApi\Client\Exception;
 
 class InvalidClientException extends ClientException
 {

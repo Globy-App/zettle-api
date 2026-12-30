@@ -2,21 +2,21 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi;
+namespace GlobyApp\ZettleApi;
 
 use DateTime;
 use DateTimeImmutable;
+use GlobyApp\ZettleApi\API\Universal\IzettlePostable;
+use GlobyApp\ZettleApi\Client\AccessToken;
+use GlobyApp\ZettleApi\Client\ApiScope;
+use GlobyApp\ZettleApi\Client\Exception\AccessTokenExpiredException;
+use GlobyApp\ZettleApi\Client\Exception\AccessTokenNotRefreshableException;
+use GlobyApp\ZettleApi\Client\Exception\GuzzleClientExceptionHandler;
+use GlobyApp\ZettleApi\Exception\UnprocessableEntityException;
 use GuzzleHttp\Client;
 use GuzzleHttp\ClientInterface;
 use GuzzleHttp\Exception\ClientException;
 use GuzzleHttp\Exception\RequestException;
-use LauLamanApps\IzettleApi\API\Universal\IzettlePostable;
-use LauLamanApps\IzettleApi\Client\AccessToken;
-use LauLamanApps\IzettleApi\Client\ApiScope;
-use LauLamanApps\IzettleApi\Client\Exception\AccessTokenExpiredException;
-use LauLamanApps\IzettleApi\Client\Exception\AccessTokenNotRefreshableException;
-use LauLamanApps\IzettleApi\Client\Exception\GuzzleClientExceptionHandler;
-use LauLamanApps\IzettleApi\Exception\UnprocessableEntityException;
 use Psr\Http\Message\ResponseInterface;
 
 class GuzzleIzettleClient implements IzettleClientInterface

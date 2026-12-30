@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Image\Exceptions;
+namespace GlobyApp\ZettleApi\Client\Image\Exceptions;
 
 use Exception;
 

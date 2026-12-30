@@ -1,5 +1,5 @@
 {
-  "name": "net-tools/zettle-api",
+  "name": "globyapp/zettle-api",
   "description": "Zettle by PayPal API PHP Client",
   "license": "MIT",
   "authors": [
@@ -19,12 +19,12 @@
   ],
   "autoload": {
     "psr-4": {
-      "LauLamanApps\\IzettleApi\\": "src/"
+      "GlobyApp\\ZettleApi\\": "src/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "LauLamanApps\\IzettleApi\\Tests\\": "tests/"
+      "GlobyApp\\ZettleApi\\Tests\\": "tests/"
     }
   },
   "require": {

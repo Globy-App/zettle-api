@@ -2,9 +2,7 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\API\Finance\Enum;
-
-use Werkspot\Enum\AbstractEnum;
+namespace GlobyApp\ZettleApi\API\Finance\Enum;
 
 enum Periodicity: string
 {

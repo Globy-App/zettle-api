@@ -2,18 +2,18 @@ Zettle by PayPal API
 ====================
 The Zettle by PayPal API provides a simple integration of the [Zettle by PayPal API][zettleapi] for your PHP project.
 
-[![Build Status](https://travis-ci.org/LauLamanApps/iZettleApi.svg?branch=master)](https://travis-ci.org/LauLamanApps/iZettleApi)
-[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/LauLamanApps/iZettleApi/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/LauLamanApps/iZettleApi/?branch=master)
-[![Code Coverage](https://scrutinizer-ci.com/g/LauLamanApps/iZettleApi/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/LauLamanApps/iZettleApi/?branch=master)
-[![Latest Stable Version](https://poser.pugx.org/laulamanapps/Izettle-api/v/stable)](https://packagist.org/packages/laulamanapps/izettle-api)
-[![License](https://poser.pugx.org/laulamanapps/Izettle-api/license)](https://packagist.org/packages/laulamanapps/izettle-api)
+[![Build Status](https://travis-ci.org/Globy-App/zettle-api.svg?branch=master)](https://travis-ci.org/Globy-App/zettle-api)
+[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/Globy-App/zettle-api/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/Globy-App/zettle-api/?branch=master)
+[![Code Coverage](https://scrutinizer-ci.com/g/Globy-App/zettle-api/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/Globy-App/zettle-api/?branch=master)
+[![Latest Stable Version](https://poser.pugx.org/globyapp/zettle-api/v/stable)](https://packagist.org/packages/globyapp/zettle-api)
+[![License](https://poser.pugx.org/globyapp/zettle-api/license)](https://packagist.org/packages/globyapp/zettle-api)
 
 Installation
 ------------
 With [composer](http://packagist.org), add:
 
 ```bash
-$ composer require laulamanapps/izettle-api
+$ composer require globyapp/zettle-api
 ```
 
 Run Tests
@@ -31,8 +31,8 @@ Get yourself an access token. you'll need an `clientId` and `clientSecret` for t
 for performance benefits, it might be wise to store the access token in a cache like [Redis](https://redis.io/).
 ```php
 use GuzzleHttp\Client;
-use LauLamanApps\IzettleApi\GuzzleIzettleClient;
-use LauLamanApps\IzettleApi\IzettleClientFactory;
+use GlobyApp\ZettleApi\GuzzleIzettleClient;
+use GlobyApp\ZettleApi\IzettleClientFactory;
 
 $izettleClient = new GuzzleIzettleClient(new Client(), 'clientId', 'clientSecret');
 $accessToken = $izettleClient->getAccessTokenFromUserLogin('john.doe@example.com', 'password');
@@ -47,8 +47,8 @@ $library = $productClient->getLibrary();
 
 ```php
 use GuzzleHttp\Client;
-use LauLamanApps\IzettleApi\GuzzleIzettleClient;
-use LauLamanApps\IzettleApi\IzettleClientFactory;
+use GlobyApp\ZettleApi\GuzzleIzettleClient;
+use GlobyApp\ZettleApi\IzettleClientFactory;
 
 $accessToken = ...; //-- Get from cache
 

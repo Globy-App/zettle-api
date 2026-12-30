@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client;
 
 use DateTimeImmutable;
-use LauLamanApps\IzettleApi\Client\AccessToken;
+use GlobyApp\ZettleApi\Client\AccessToken;
 use PHPUnit\Framework\TestCase;
 
 /**

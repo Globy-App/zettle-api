@@ -2,25 +2,25 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client;
 
-use LauLamanApps\IzettleApi\API\ImageCollection;
-use LauLamanApps\IzettleApi\API\Product\Category;
-use LauLamanApps\IzettleApi\API\Product\CategoryCollection;
-use LauLamanApps\IzettleApi\API\Product\Discount;
-use LauLamanApps\IzettleApi\API\Product\DiscountCollection;
-use LauLamanApps\IzettleApi\API\Product\Library;
-use LauLamanApps\IzettleApi\API\Product\Product;
-use LauLamanApps\IzettleApi\API\Product\ProductCollection;
-use LauLamanApps\IzettleApi\API\Product\Variant;
-use LauLamanApps\IzettleApi\API\Product\VariantCollection;
-use LauLamanApps\IzettleApi\Client\Product\CategoryBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Product\DiscountBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Product\LibraryBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Product\ProductBuilderInterface;
-use LauLamanApps\IzettleApi\Client\ProductClient;
-use LauLamanApps\IzettleApi\IzettleClientInterface;
-use LauLamanApps\IzettleApi\Tests\Unit\MockeryAssertionTrait;
+use GlobyApp\ZettleApi\API\ImageCollection;
+use GlobyApp\ZettleApi\API\Product\Category;
+use GlobyApp\ZettleApi\API\Product\CategoryCollection;
+use GlobyApp\ZettleApi\API\Product\Discount;
+use GlobyApp\ZettleApi\API\Product\DiscountCollection;
+use GlobyApp\ZettleApi\API\Product\Library;
+use GlobyApp\ZettleApi\API\Product\Product;
+use GlobyApp\ZettleApi\API\Product\ProductCollection;
+use GlobyApp\ZettleApi\API\Product\Variant;
+use GlobyApp\ZettleApi\API\Product\VariantCollection;
+use GlobyApp\ZettleApi\Client\Product\CategoryBuilderInterface;
+use GlobyApp\ZettleApi\Client\Product\DiscountBuilderInterface;
+use GlobyApp\ZettleApi\Client\Product\LibraryBuilderInterface;
+use GlobyApp\ZettleApi\Client\Product\ProductBuilderInterface;
+use GlobyApp\ZettleApi\Client\ProductClient;
+use GlobyApp\ZettleApi\IzettleClientInterface;
+use GlobyApp\ZettleApi\Tests\Unit\MockeryAssertionTrait;
 use Mockery;
 use Money\Money;
 use PHPUnit\Framework\TestCase;

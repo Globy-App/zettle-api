@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client\Universal;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client\Universal;
 
-use LauLamanApps\IzettleApi\API\Image;
-use LauLamanApps\IzettleApi\API\ImageCollection;
-use LauLamanApps\IzettleApi\Client\Universal\ImageBuilder;
+use GlobyApp\ZettleApi\API\Image;
+use GlobyApp\ZettleApi\API\ImageCollection;
+use GlobyApp\ZettleApi\Client\Universal\ImageBuilder;
 use PHPUnit\Framework\TestCase;
 
 /**

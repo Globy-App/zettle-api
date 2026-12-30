@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client\Product;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client\Product;
 
-use LauLamanApps\IzettleApi\API\Product\Variant;
-use LauLamanApps\IzettleApi\API\Product\VariantCollection;
-use LauLamanApps\IzettleApi\Client\Product\VariantBuilder;
+use GlobyApp\ZettleApi\API\Product\Variant;
+use GlobyApp\ZettleApi\API\Product\VariantCollection;
+use GlobyApp\ZettleApi\Client\Product\VariantBuilder;
 use Money\Money;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
