@@ -3,6 +3,10 @@
   "description": "Zettle by PayPal API PHP Client",
   "license": "MIT",
   "authors": [
+    {
+      "name": "Justin Ruiter",
+      "email": "globy@justinruiter.nl"
+    },
 	{
 		"name": "Pierre",
 		"email": "dev@nettools.ovh",
@@ -33,7 +37,8 @@
   "require-dev": {
     "phpunit/phpunit": "^9.5",
     "mockery/mockery": "^1.5",
-    "friendsofphp/php-cs-fixer": "^3.9"
+    "friendsofphp/php-cs-fixer": "^3.9",
+    "ext-simplexml": "*"
   },
   "scripts": {
     "test": "phpunit",
