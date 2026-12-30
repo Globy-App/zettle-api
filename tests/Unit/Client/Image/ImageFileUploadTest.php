@@ -11,9 +11,7 @@ use GlobyApp\ZettleApi\Client\Image\Exceptions\MaximumImageFileSizeExcededExcept
 use GlobyApp\ZettleApi\Client\Image\ImageFileUpload;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ImageFileUploadTest extends TestCase
 {
     /**

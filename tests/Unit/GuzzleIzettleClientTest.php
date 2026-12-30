@@ -22,9 +22,7 @@ use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\StreamInterface;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class GuzzleIzettleClientTest extends TestCase
 {
     use MockeryAssertionTrait;

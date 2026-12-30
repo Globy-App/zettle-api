@@ -11,9 +11,7 @@ use Money\Money;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class VariantsBuilderTest extends TestCase
 {
     /**
@@ -96,8 +94,6 @@ final class VariantsBuilderTest extends TestCase
                         ],
                         "vatPercentage" => "6.0",
                     ],
-                ],
-                [
                     [
                         "uuid" => (string) Uuid::uuid1(),
                         "name" => "Variant B",

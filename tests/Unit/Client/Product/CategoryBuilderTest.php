@@ -11,9 +11,7 @@ use GlobyApp\ZettleApi\Client\Product\CategoryBuilder;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class CategoryBuilderTest extends TestCase
 {
     /**
@@ -100,8 +98,6 @@ final class CategoryBuilderTest extends TestCase
                         'updatedBy' => (string) Uuid::uuid1(),
                         'created' => '2018-06-21T13:12:49.272+0000',
                     ],
-                ],
-                [
                     [
                         'uuid' => (string) Uuid::uuid1(),
                         'name' => 'category4',

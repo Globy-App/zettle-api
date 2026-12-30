@@ -8,18 +8,13 @@ use Mockery;
 
 trait MockeryAssertionTrait
 {
-    /**
-     * @before
-     * @return void
-     */
+    #[\PHPUnit\Framework\Attributes\Before]
     public function setupMockeryContainer(): void
     {
         Mockery::resetContainer();
     }
 
-    /**
-     * @after
-     */
+    #[\PHPUnit\Framework\Attributes\After]
     public function tearDownMockeryContainer(): void
     {
         if ($container = Mockery::getContainer()) {

@@ -16,9 +16,7 @@ use GlobyApp\ZettleApi\Client\Universal\ImageBuilderInterface;
 use Mockery;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ProductBuilderTest extends TestCase
 {
     /**

@@ -8,9 +8,7 @@ use GlobyApp\ZettleApi\Client\ApiScope;
 use GlobyApp\ZettleApi\Client\ApiScope\Rights;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ApiScopeTest extends TestCase
 {
     /**

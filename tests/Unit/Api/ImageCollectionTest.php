@@ -8,9 +8,7 @@ use GlobyApp\ZettleApi\API\Image;
 use GlobyApp\ZettleApi\API\ImageCollection;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ImageCollectionTest extends TestCase
 {
     /**

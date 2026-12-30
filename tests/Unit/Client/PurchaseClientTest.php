@@ -19,10 +19,8 @@ use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\ResponseInterface;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
-final class PurchaseClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Small]
+final class PurchaseClientTest extends AbstractClientTestCase
 {
     /**
      */

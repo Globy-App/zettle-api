@@ -15,7 +15,7 @@ use Money\Money;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 
-/** * @small */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ProductTest extends TestCase
 {
     /**

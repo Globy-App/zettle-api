@@ -7,9 +7,7 @@ namespace GlobyApp\ZettleApi\Tests\Unit\Client\Finance;
 use GlobyApp\ZettleApi\Client\Finance\AccountTransactionBuilder;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class AccountTransactionBuilderTest extends TestCase
 {
     /**

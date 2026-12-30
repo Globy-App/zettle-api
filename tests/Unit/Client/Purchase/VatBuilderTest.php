@@ -8,9 +8,7 @@ use GlobyApp\ZettleApi\Client\Purchase\VatBuilder;
 use Money\Currency;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class VatBuilderTest extends TestCase
 {
     /**

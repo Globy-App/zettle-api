@@ -9,9 +9,7 @@ use GlobyApp\ZettleApi\API\Product\CategoryCollection;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class CategoryCollectionTest extends TestCase
 {
     /**

@@ -17,9 +17,7 @@ use Money\Currency;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class PaymentBuilderTest extends TestCase
 {
     /**

@@ -14,9 +14,7 @@ use Mockery;
 use Money\Money;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class DiscountBuilderTest extends TestCase
 {
     /**

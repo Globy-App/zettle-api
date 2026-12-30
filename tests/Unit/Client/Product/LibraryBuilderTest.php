@@ -14,9 +14,7 @@ use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 use Ramsey\Uuid\UuidInterface;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class LibraryBuilderTest extends TestCase
 {
     /**

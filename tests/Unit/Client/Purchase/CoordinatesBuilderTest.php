@@ -8,9 +8,7 @@ use GlobyApp\ZettleApi\API\Purchase\Coordinates;
 use GlobyApp\ZettleApi\Client\Purchase\CoordinatesBuilder;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class CoordinatesBuilderTest extends TestCase
 {
     /**

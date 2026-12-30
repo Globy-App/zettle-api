@@ -14,9 +14,7 @@ use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 use stdClass;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class PurchaseHistoryTest extends TestCase
 {
     /**

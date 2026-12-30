@@ -10,10 +10,8 @@ use GlobyApp\ZettleApi\API\Product\Category;
 use GlobyApp\ZettleApi\API\Product\Discount;
 use GlobyApp\ZettleApi\IzettleClientFactory;
 
-/**
- * @medium
- */
-final class ProductClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Medium]
+final class ProductClientTest extends AbstractClientTestCase
 {
     /**
      */

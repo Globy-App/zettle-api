@@ -8,10 +8,8 @@ use GlobyApp\ZettleApi\API\Image;
 use GlobyApp\ZettleApi\Client\Image\ImageUrlUpload;
 use GlobyApp\ZettleApi\IzettleClientFactory;
 
-/**
- * @medium
- */
-final class ImageClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Medium]
+final class ImageClientTest extends AbstractClientTestCase
 {
     /**
      */

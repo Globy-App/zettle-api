@@ -8,9 +8,7 @@ use DateTimeImmutable;
 use GlobyApp\ZettleApi\Client\AccessToken;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class AccessTokenTest extends TestCase
 {
     /**

@@ -15,10 +15,8 @@ use GlobyApp\ZettleApi\Client\Purchase\Exception\PurchaseNotFoundException;
 use GlobyApp\ZettleApi\IzettleClientFactory;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @medium
- */
-final class PurchaseClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Medium]
+final class PurchaseClientTest extends AbstractClientTestCase
 {
     /**
      */

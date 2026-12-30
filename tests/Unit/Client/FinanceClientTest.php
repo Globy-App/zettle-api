@@ -16,10 +16,8 @@ use Mockery\MockInterface;
 use Money\Money;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
-final class FinanceClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Small]
+final class FinanceClientTest extends AbstractClientTestCase
 {
     /**
      */

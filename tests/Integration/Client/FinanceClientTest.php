@@ -8,10 +8,8 @@ use DateTime;
 use GlobyApp\ZettleApi\API\Finance\Enum\AccountTypeGroup;
 use GlobyApp\ZettleApi\IzettleClientFactory;
 
-/**
- * @medium
- */
-final class FinanceClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Medium]
+final class FinanceClientTest extends AbstractClientTestCase
 {
     /**
      */

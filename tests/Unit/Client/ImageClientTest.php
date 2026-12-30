@@ -13,10 +13,8 @@ use Mockery;
 use Mockery\MockInterface;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
-final class ImageClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Small]
+final class ImageClientTest extends AbstractClientTestCase
 {
     /**
      */

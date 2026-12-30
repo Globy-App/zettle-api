@@ -14,9 +14,7 @@ use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\Psr7\Response;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @medium
- */
+#[\PHPUnit\Framework\Attributes\Medium]
 final class GuzzleIzettleClientTest extends TestCase
 {
     /**

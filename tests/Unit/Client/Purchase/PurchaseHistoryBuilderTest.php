@@ -10,9 +10,7 @@ use GlobyApp\ZettleApi\Client\Purchase\PurchaseHistoryBuilder;
 use Mockery;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class PurchaseHistoryBuilderTest extends TestCase
 {
     /**

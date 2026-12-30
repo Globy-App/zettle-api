@@ -11,9 +11,7 @@ use GlobyApp\ZettleApi\API\Product\ProductCollection;
 use GlobyApp\ZettleApi\API\Product\VariantCollection;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ProductCollectionTest extends TestCase
 {
     /**
