@@ -10,14 +10,12 @@ use GlobyApp\ZettleApi\Client\Purchase\ProductBuilder;
 use Money\Currency;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ProductBuilderTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function parseArray(): void
     {
         $data = $this->getProductData();

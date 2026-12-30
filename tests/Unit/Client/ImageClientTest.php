@@ -13,14 +13,12 @@ use Mockery;
 use Mockery\MockInterface;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
-final class ImageClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Small]
+final class ImageClientTest extends AbstractClientTestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function postImage_WithImageUrlUpload(): void
     {
         $organizationUuid = Uuid::uuid1();
@@ -39,9 +37,7 @@ final class ImageClientTest extends AbstractClientTest
         $financeClient->postImage($imageUploadRequest);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function postImage_WithImageFileUpload(): void
     {
         $organizationUuid = Uuid::uuid1();

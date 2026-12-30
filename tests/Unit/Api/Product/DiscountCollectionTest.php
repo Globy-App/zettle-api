@@ -9,14 +9,12 @@ use GlobyApp\ZettleApi\API\Product\Discount;
 use GlobyApp\ZettleApi\API\Product\DiscountCollection;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class DiscountCollectionTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function discountCollection(): void
     {
         $discount1 = $this->getDiscountWithUuid();

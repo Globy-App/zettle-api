@@ -9,14 +9,12 @@ use GlobyApp\ZettleApi\API\Product\CategoryCollection;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class CategoryCollectionTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function categoryCollection(): void
     {
         $category1 = $this->getCategoryWithUuid((string) Uuid::uuid1());

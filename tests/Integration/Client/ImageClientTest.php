@@ -8,14 +8,12 @@ use GlobyApp\ZettleApi\API\Image;
 use GlobyApp\ZettleApi\Client\Image\ImageUrlUpload;
 use GlobyApp\ZettleApi\IzettleClientFactory;
 
-/**
- * @medium
- */
-final class ImageClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Medium]
+final class ImageClientTest extends AbstractClientTestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getPurchaseHistory(): void
     {
         $json = file_get_contents(__DIR__ . '/files/ImageClient/postImage.json');

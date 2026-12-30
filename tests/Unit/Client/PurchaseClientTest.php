@@ -19,14 +19,12 @@ use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\ResponseInterface;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
-final class PurchaseClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Small]
+final class PurchaseClientTest extends AbstractClientTestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getPurchaseHistory(): void
     {
         $data = ['getPurchaseHistoryTest'];
@@ -39,9 +37,7 @@ final class PurchaseClientTest extends AbstractClientTest
         $purchaseClient->getPurchaseHistory();
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getPurchase(): void
     {
         $purchaseUuid = Uuid::uuid1();

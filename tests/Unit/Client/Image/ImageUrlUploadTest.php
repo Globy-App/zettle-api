@@ -7,14 +7,12 @@ namespace GlobyApp\ZettleApi\Tests\Unit\Client\Image;
 use GlobyApp\ZettleApi\Client\Image\ImageUrlUpload;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ImageUrlUploadTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function productImageUpload_withURL(): void
     {
         $imageUrl = 'https://example.com/image.png';

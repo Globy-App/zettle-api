@@ -15,14 +15,12 @@ use GlobyApp\ZettleApi\Client\Purchase\Exception\PurchaseNotFoundException;
 use GlobyApp\ZettleApi\IzettleClientFactory;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @medium
- */
-final class PurchaseClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Medium]
+final class PurchaseClientTest extends AbstractClientTestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getPurchaseHistory(): void
     {
         $json = file_get_contents(__DIR__ . '/files/PurchaseClient/getPurchaseHistory.json');
@@ -41,9 +39,7 @@ final class PurchaseClientTest extends AbstractClientTest
         }
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getPurchase(): void
     {
         $json = file_get_contents(__DIR__ . '/files/PurchaseClient/getPurchase.json');
@@ -56,9 +52,7 @@ final class PurchaseClientTest extends AbstractClientTest
         $this->assertPurchase($purchase, $data);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getPurchase_404ShouldThrowException(): void
     {
         $iZettleClient = $this->getGuzzleIzettleClient(404, '{"developerMessage":"XXX not found","errorType":null,"violations":[]}');

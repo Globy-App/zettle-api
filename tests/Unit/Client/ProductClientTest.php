@@ -27,14 +27,12 @@ use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\ResponseInterface;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
-final class ProductClientTest extends AbstractClientTest
+#[\PHPUnit\Framework\Attributes\Small]
+final class ProductClientTest extends AbstractClientTestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getCategories(): void
     {
         $organizationUuid = Uuid::uuid1();
@@ -58,9 +56,7 @@ final class ProductClientTest extends AbstractClientTest
         $productClient->getCategories();
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function createCategory(): void
     {
         $organizationUuid = Uuid::uuid1();
@@ -82,9 +78,7 @@ final class ProductClientTest extends AbstractClientTest
         $productClient->createCategory($category);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getDiscounts(): void
     {
         $organizationUuid = Uuid::uuid1();
@@ -107,9 +101,7 @@ final class ProductClientTest extends AbstractClientTest
         $productClient->getDiscounts();
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function createDiscount(): void
     {
         $discount = $this->getDiscount();
@@ -131,9 +123,7 @@ final class ProductClientTest extends AbstractClientTest
         $productClient->createDiscount($discount);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function deleteDiscount(): void
     {
         $discount = $this->getDiscount();
@@ -155,9 +145,7 @@ final class ProductClientTest extends AbstractClientTest
         $productClient->deleteDiscount($discount);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getLibrary(): void
     {
         $organizationUuid = Uuid::uuid1();
@@ -188,9 +176,7 @@ final class ProductClientTest extends AbstractClientTest
         $productClient->getLibrary();
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function getProducts(): void
     {
         $organizationUuid = Uuid::uuid1();
@@ -213,9 +199,7 @@ final class ProductClientTest extends AbstractClientTest
         $productClient->getProducts();
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function createProduct(): void
     {
         $product = $this->getProduct();
@@ -237,9 +221,7 @@ final class ProductClientTest extends AbstractClientTest
         $productClient->createProduct($product);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function deleteProduct(): void
     {
         $product = $this->getProduct();

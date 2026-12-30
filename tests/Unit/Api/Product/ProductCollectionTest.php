@@ -11,14 +11,12 @@ use GlobyApp\ZettleApi\API\Product\ProductCollection;
 use GlobyApp\ZettleApi\API\Product\VariantCollection;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ProductCollectionTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function productCollection(): void
     {
         $product1 = $this->getProductWithUuid();

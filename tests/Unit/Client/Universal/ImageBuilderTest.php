@@ -9,14 +9,12 @@ use GlobyApp\ZettleApi\API\ImageCollection;
 use GlobyApp\ZettleApi\Client\Universal\ImageBuilder;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ImageBuilderTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function buildFromJson(): void
     {
         $json = file_get_contents(__DIR__ . '/json-files/buildFromJson.json');
@@ -31,9 +29,7 @@ final class ImageBuilderTest extends TestCase
         $this->assertContains($image->getLargeImageUrl(), $data['imageUrls']);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function buildFromArray(): void
     {
         $data = [

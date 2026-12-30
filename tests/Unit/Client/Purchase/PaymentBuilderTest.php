@@ -17,14 +17,12 @@ use Money\Currency;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class PaymentBuilderTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function parseArray(): void
     {
         $paymentData = [
@@ -54,10 +52,8 @@ final class PaymentBuilderTest extends TestCase
         }
     }
 
-    /**
-     * @test
-     * @dataProvider getPaymentData
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getPaymentData')]
     public function build($paymentData, $expectedClass): void
     {
         $builder = new PaymentBuilder();
@@ -107,7 +103,7 @@ final class PaymentBuilderTest extends TestCase
         $this->assertSame($paymentData['attributes']['dueDate'], $payment->getDueDate()->format('Y-m-d'));
     }
 
-    public function getPaymentData(): array
+    public static function getPaymentData(): array
     {
         return [
             PaymentBuilder::CARD . 1 => [
@@ -195,9 +191,7 @@ final class PaymentBuilderTest extends TestCase
         ];
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function parseNonConfiguredPaymentType(): void
     {
         $builder = new PaymentBuilder();

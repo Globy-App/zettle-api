@@ -11,15 +11,13 @@ use Money\Money;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class VariantsBuilderTest extends TestCase
 {
     /**
-     * @test
-     * @dataProvider getVariantArrayData
      */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getVariantArrayData')]
     public function buildFromArray(array $data): void
     {
         $builder = new VariantBuilder();
@@ -54,7 +52,7 @@ final class VariantsBuilderTest extends TestCase
         }
     }
 
-    public function getVariantArrayData(): array
+    public static function getVariantArrayData(): array
     {
         return [
             'single variant' => [
@@ -96,8 +94,6 @@ final class VariantsBuilderTest extends TestCase
                         ],
                         "vatPercentage" => "6.0",
                     ],
-                ],
-                [
                     [
                         "uuid" => (string) Uuid::uuid1(),
                         "name" => "Variant B",

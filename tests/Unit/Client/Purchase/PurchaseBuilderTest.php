@@ -17,14 +17,12 @@ use Money\Currency;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class PurchaseBuilderTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function buildFromJson(): void
     {
         $data = $this->getDataSet1();
@@ -59,9 +57,7 @@ final class PurchaseBuilderTest extends TestCase
         $this->assertSame($data['refunded'], $purchase->isRefunded());
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function buildFromJsonArray(): void
     {
         $data[] = $this->getDataSet1();

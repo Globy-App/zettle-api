@@ -1,6 +1,5 @@
 coverage/
 composer
-composer.lock
 .idea/
 .php-cs-fixer.cache
 .phpunit.cache

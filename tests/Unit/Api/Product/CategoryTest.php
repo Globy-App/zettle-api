@@ -8,14 +8,12 @@ use GlobyApp\ZettleApi\API\Product\Category;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class CategoryTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function new(): void
     {
         $name = 'name';

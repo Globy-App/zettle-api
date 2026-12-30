@@ -9,15 +9,13 @@ use GlobyApp\ZettleApi\API\Purchase\Exception\InvalidLatitudeException;
 use GlobyApp\ZettleApi\API\Purchase\Exception\InvalidLongitudeException;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class CoordinatesTest extends TestCase
 {
     /**
-     * @test
-     * @dataProvider getCoordinates
      */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getCoordinates')]
     public function coordinate(float $latitude, float $longitude, float $accuracyMeters): void
     {
         $coordinate = new Coordinates($latitude, $longitude, $accuracyMeters);
@@ -27,7 +25,7 @@ final class CoordinatesTest extends TestCase
         $this->assertSame($accuracyMeters, $coordinate->getAccuracyMeters());
     }
 
-    public function getCoordinates(): array
+    public static function getCoordinates(): array
     {
         return [
             'Almere Poort, The Netherlands' => [52.3504547, 5.1511458, 10],
@@ -36,10 +34,8 @@ final class CoordinatesTest extends TestCase
         ];
     }
 
-    /**
-     * @test
-     * @dataProvider getInvalidLatitude
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getInvalidLatitude')]
     public function invalidLatitude(float $latitude): void
     {
         $this->expectException(InvalidLatitudeException::class);
@@ -47,7 +43,7 @@ final class CoordinatesTest extends TestCase
         new Coordinates($latitude, 5.1511458, 10.0);
     }
 
-    public function getInvalidLatitude(): array
+    public static function getInvalidLatitude(): array
     {
         return [
             [-90.0000001],
@@ -55,10 +51,8 @@ final class CoordinatesTest extends TestCase
         ];
     }
 
-    /**
-     * @test
-     * @dataProvider getInvalidLongitude
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('getInvalidLongitude')]
     public function invalidLongitude(float $longitude): void
     {
         $this->expectException(InvalidLongitudeException::class);
@@ -66,7 +60,7 @@ final class CoordinatesTest extends TestCase
         new Coordinates(52.3504547, $longitude, 10.0);
     }
 
-    public function getInvalidLongitude(): array
+    public static function getInvalidLongitude(): array
     {
         return [
             [-180.0000001],

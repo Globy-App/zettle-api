@@ -11,14 +11,12 @@ use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 use Ramsey\Uuid\UuidInterface;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class VariantCollectionTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function variantCollection(): void
     {
         $variant1 = $this->getVariantWithUuid();

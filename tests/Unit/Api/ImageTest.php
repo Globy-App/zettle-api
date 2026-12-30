@@ -7,14 +7,12 @@ namespace GlobyApp\ZettleApi\Tests\Unit\Api;
 use GlobyApp\ZettleApi\API\Image;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ImageTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function image(): void
     {
         $filename = 'image.jpg';

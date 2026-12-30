@@ -16,7 +16,7 @@ use GlobyApp\ZettleApi\Exception\UnprocessableEntityException;
 use GuzzleHttp\Client;
 use GuzzleHttp\ClientInterface;
 use GuzzleHttp\Exception\ClientException;
-use GuzzleHttp\Exception\RequestException;
+use GuzzleHttp\Exception\ResponseException;
 use Psr\Http\Message\ResponseInterface;
 
 class GuzzleIzettleClient implements IzettleClientInterface
@@ -157,7 +157,7 @@ class GuzzleIzettleClient implements IzettleClientInterface
 
         try {
             $response = $this->guzzleClient->get($url, $options);
-        } catch (RequestException $exception) {
+        } catch (ResponseException $exception) {
             GuzzleClientExceptionHandler::handleRequestException($exception);
         }
 

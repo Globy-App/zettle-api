@@ -11,14 +11,12 @@ use GlobyApp\ZettleApi\Client\Image\Exceptions\MaximumImageFileSizeExcededExcept
 use GlobyApp\ZettleApi\Client\Image\ImageFileUpload;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @small
- */
+#[\PHPUnit\Framework\Attributes\Small]
 final class ImageFileUploadTest extends TestCase
 {
     /**
-     * @test
      */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function productImageUpload_withImage(): void
     {
         $file = __DIR__ . '/files/50x50-good.png';
@@ -30,9 +28,7 @@ final class ImageFileUploadTest extends TestCase
         $this->assertSame(['imageFormat' => $imageFormat, 'imageData' => $imageData], json_decode($productImageUpload->getPostBodyData(), true));
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function fileSizeIsToBig_shouldThrowException(): void
     {
         $this->expectException(MaximumImageFileSizeExcededException::class);
@@ -40,9 +36,7 @@ final class ImageFileUploadTest extends TestCase
         new ImageFileUpload(__DIR__ . '/files/3840x2160-filesize-to-big.png');
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function fileIsNotAnImage_shouldThrowException(): void
     {
         $this->expectException(FileIsNotAnImageException::class);
@@ -50,9 +44,7 @@ final class ImageFileUploadTest extends TestCase
         new ImageFileUpload(__DIR__ . '/files/text.txt');
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function notAllowedFileType_shouldThrowException(): void
     {
         $this->expectException(ImageTypeNotAllowedException::class);
@@ -60,9 +52,7 @@ final class ImageFileUploadTest extends TestCase
         new ImageFileUpload(__DIR__ . '/files/50x50-file-type-not-allowed.swf');
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function toSmallImageSize_shouldThrowException(): void
     {
         $this->expectException(ImageIsToSmallException::class);
