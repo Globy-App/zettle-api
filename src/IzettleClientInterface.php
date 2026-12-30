@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi;
+namespace GlobyApp\ZettleApi;
 
-use LauLamanApps\IzettleApi\API\Universal\IzettlePostable;
-use LauLamanApps\IzettleApi\Client\AccessToken;
-use LauLamanApps\IzettleApi\Client\ApiScope;
-use LauLamanApps\IzettleApi\Exception\UnprocessableEntityException;
+use GlobyApp\ZettleApi\API\Universal\IzettlePostable;
+use GlobyApp\ZettleApi\Client\AccessToken;
+use GlobyApp\ZettleApi\Client\ApiScope;
+use GlobyApp\ZettleApi\Exception\UnprocessableEntityException;
 use Psr\Http\Message\ResponseInterface;
 
 interface IzettleClientInterface

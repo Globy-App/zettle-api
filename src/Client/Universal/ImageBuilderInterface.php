@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Universal;
+namespace GlobyApp\ZettleApi\Client\Universal;
 
-use LauLamanApps\IzettleApi\API\Image;
-use LauLamanApps\IzettleApi\API\ImageCollection;
+use GlobyApp\ZettleApi\API\Image;
+use GlobyApp\ZettleApi\API\ImageCollection;
 
 interface ImageBuilderInterface extends BuilderInterface
 {

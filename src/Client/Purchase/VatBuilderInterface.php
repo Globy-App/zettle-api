@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Purchase;
+namespace GlobyApp\ZettleApi\Client\Purchase;
 
 use Money\Currency;
 use Money\Money;

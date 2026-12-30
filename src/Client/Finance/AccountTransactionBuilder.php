@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Finance;
+namespace GlobyApp\ZettleApi\Client\Finance;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\Finance\AccountTransaction;
-use LauLamanApps\IzettleApi\API\Finance\Enum\TransactionType;
+use GlobyApp\ZettleApi\API\Finance\AccountTransaction;
+use GlobyApp\ZettleApi\API\Finance\Enum\TransactionType;
 use Psr\Http\Message\ResponseInterface;
 use Ramsey\Uuid\Uuid;
 

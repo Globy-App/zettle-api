@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Purchase;
+namespace GlobyApp\ZettleApi\Client\Purchase;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\Purchase\AbstractPayment;
-use LauLamanApps\IzettleApi\API\Purchase\Payment\CardPayment;
-use LauLamanApps\IzettleApi\API\Purchase\Payment\CashPayment;
-use LauLamanApps\IzettleApi\API\Purchase\Payment\InvoicePayment;
-use LauLamanApps\IzettleApi\API\Purchase\Payment\MobilePayment;
-use LauLamanApps\IzettleApi\API\Purchase\Payment\SwishPayment;
-use LauLamanApps\IzettleApi\API\Purchase\Payment\VippsPayment;
-use LauLamanApps\IzettleApi\Client\Purchase\Exception\PaymentTypeNotConfiguredException;
+use GlobyApp\ZettleApi\API\Purchase\AbstractPayment;
+use GlobyApp\ZettleApi\API\Purchase\Payment\CardPayment;
+use GlobyApp\ZettleApi\API\Purchase\Payment\CashPayment;
+use GlobyApp\ZettleApi\API\Purchase\Payment\InvoicePayment;
+use GlobyApp\ZettleApi\API\Purchase\Payment\MobilePayment;
+use GlobyApp\ZettleApi\API\Purchase\Payment\SwishPayment;
+use GlobyApp\ZettleApi\API\Purchase\Payment\VippsPayment;
+use GlobyApp\ZettleApi\Client\Purchase\Exception\PaymentTypeNotConfiguredException;
 use Money\Currency;
 use Money\Money;
 use Ramsey\Uuid\Uuid;

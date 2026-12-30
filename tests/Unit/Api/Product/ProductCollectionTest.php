@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Api\Product;
+namespace GlobyApp\ZettleApi\Tests\Unit\Api\Product;
 
-use LauLamanApps\IzettleApi\API\ImageCollection;
-use LauLamanApps\IzettleApi\API\Product\CategoryCollection;
-use LauLamanApps\IzettleApi\API\Product\Product;
-use LauLamanApps\IzettleApi\API\Product\ProductCollection;
-use LauLamanApps\IzettleApi\API\Product\VariantCollection;
+use GlobyApp\ZettleApi\API\ImageCollection;
+use GlobyApp\ZettleApi\API\Product\CategoryCollection;
+use GlobyApp\ZettleApi\API\Product\Product;
+use GlobyApp\ZettleApi\API\Product\ProductCollection;
+use GlobyApp\ZettleApi\API\Product\VariantCollection;
 use PHPUnit\Framework\TestCase;
 
 /**

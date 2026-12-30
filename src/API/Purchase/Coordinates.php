@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\API\Purchase;
+namespace GlobyApp\ZettleApi\API\Purchase;
 
-use LauLamanApps\IzettleApi\API\Purchase\Exception\InvalidLatitudeException;
-use LauLamanApps\IzettleApi\API\Purchase\Exception\InvalidLongitudeException;
+use GlobyApp\ZettleApi\API\Purchase\Exception\InvalidLatitudeException;
+use GlobyApp\ZettleApi\API\Purchase\Exception\InvalidLongitudeException;
 
 final class Coordinates
 {

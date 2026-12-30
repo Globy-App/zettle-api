@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client;
+namespace GlobyApp\ZettleApi\Client;
 
-use LauLamanApps\IzettleApi\API\Purchase\Purchase;
-use LauLamanApps\IzettleApi\API\Purchase\PurchaseHistory;
-use LauLamanApps\IzettleApi\Client\Exception\NotFoundException;
-use LauLamanApps\IzettleApi\Client\Purchase\Exception\PurchaseNotFoundException;
-use LauLamanApps\IzettleApi\Client\Purchase\PurchaseBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Purchase\PurchaseHistoryBuilderInterface;
-use LauLamanApps\IzettleApi\IzettleClientInterface;
+use GlobyApp\ZettleApi\API\Purchase\Purchase;
+use GlobyApp\ZettleApi\API\Purchase\PurchaseHistory;
+use GlobyApp\ZettleApi\Client\Exception\NotFoundException;
+use GlobyApp\ZettleApi\Client\Purchase\Exception\PurchaseNotFoundException;
+use GlobyApp\ZettleApi\Client\Purchase\PurchaseBuilderInterface;
+use GlobyApp\ZettleApi\Client\Purchase\PurchaseHistoryBuilderInterface;
+use GlobyApp\ZettleApi\IzettleClientInterface;
 use Ramsey\Uuid\UuidInterface;
 
 final class PurchaseClient

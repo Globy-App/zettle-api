@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client\Purchase;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client\Purchase;
 
-use LauLamanApps\IzettleApi\API\Purchase\PurchaseHistory;
-use LauLamanApps\IzettleApi\Client\Purchase\PurchaseBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Purchase\PurchaseHistoryBuilder;
+use GlobyApp\ZettleApi\API\Purchase\PurchaseHistory;
+use GlobyApp\ZettleApi\Client\Purchase\PurchaseBuilderInterface;
+use GlobyApp\ZettleApi\Client\Purchase\PurchaseHistoryBuilder;
 use Mockery;
 use PHPUnit\Framework\TestCase;
 

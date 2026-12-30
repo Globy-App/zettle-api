@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client;
 
-use LauLamanApps\IzettleApi\Client\ApiScope;
-use LauLamanApps\IzettleApi\Client\ApiScope\Rights;
+use GlobyApp\ZettleApi\Client\ApiScope;
+use GlobyApp\ZettleApi\Client\ApiScope\Rights;
 use PHPUnit\Framework\TestCase;
 
 /**

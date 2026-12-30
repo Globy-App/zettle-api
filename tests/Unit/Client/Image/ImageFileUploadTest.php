@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client\Image;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client\Image;
 
-use LauLamanApps\IzettleApi\Client\Image\Exceptions\FileIsNotAnImageException;
-use LauLamanApps\IzettleApi\Client\Image\Exceptions\ImageIsToSmallException;
-use LauLamanApps\IzettleApi\Client\Image\Exceptions\ImageTypeNotAllowedException;
-use LauLamanApps\IzettleApi\Client\Image\Exceptions\MaximumImageFileSizeExcededException;
-use LauLamanApps\IzettleApi\Client\Image\ImageFileUpload;
+use GlobyApp\ZettleApi\Client\Image\Exceptions\FileIsNotAnImageException;
+use GlobyApp\ZettleApi\Client\Image\Exceptions\ImageIsToSmallException;
+use GlobyApp\ZettleApi\Client\Image\Exceptions\ImageTypeNotAllowedException;
+use GlobyApp\ZettleApi\Client\Image\Exceptions\MaximumImageFileSizeExcededException;
+use GlobyApp\ZettleApi\Client\Image\ImageFileUpload;
 use PHPUnit\Framework\TestCase;
 
 /**

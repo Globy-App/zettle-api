@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Image;
+namespace GlobyApp\ZettleApi\Client\Image;
 
 use Exception;
-use LauLamanApps\IzettleApi\Client\Image\Exceptions\FileIsNotAnImageException;
-use LauLamanApps\IzettleApi\Client\Image\Exceptions\ImageIsToSmallException;
-use LauLamanApps\IzettleApi\Client\Image\Exceptions\ImageTypeNotAllowedException;
-use LauLamanApps\IzettleApi\Client\Image\Exceptions\MaximumImageFileSizeExcededException;
+use GlobyApp\ZettleApi\Client\Image\Exceptions\FileIsNotAnImageException;
+use GlobyApp\ZettleApi\Client\Image\Exceptions\ImageIsToSmallException;
+use GlobyApp\ZettleApi\Client\Image\Exceptions\ImageTypeNotAllowedException;
+use GlobyApp\ZettleApi\Client\Image\Exceptions\MaximumImageFileSizeExcededException;
 
 final class ImageFileUpload implements ImageUploadRequestInterface
 {

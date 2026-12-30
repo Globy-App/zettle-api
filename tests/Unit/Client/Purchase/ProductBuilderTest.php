@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client\Purchase;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client\Purchase;
 
-use LauLamanApps\IzettleApi\API\Image;
-use LauLamanApps\IzettleApi\API\Purchase\Product;
-use LauLamanApps\IzettleApi\Client\Purchase\ProductBuilder;
+use GlobyApp\ZettleApi\API\Image;
+use GlobyApp\ZettleApi\API\Purchase\Product;
+use GlobyApp\ZettleApi\Client\Purchase\ProductBuilder;
 use Money\Currency;
 use PHPUnit\Framework\TestCase;
 

@@ -2,18 +2,16 @@ Zettle by PayPal API
 ====================
 The Zettle by PayPal API provides a simple integration of the [Zettle by PayPal API][zettleapi] for your PHP project.
 
-[![Build Status](https://travis-ci.org/LauLamanApps/iZettleApi.svg?branch=master)](https://travis-ci.org/LauLamanApps/iZettleApi)
-[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/LauLamanApps/iZettleApi/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/LauLamanApps/iZettleApi/?branch=master)
-[![Code Coverage](https://scrutinizer-ci.com/g/LauLamanApps/iZettleApi/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/LauLamanApps/iZettleApi/?branch=master)
-[![Latest Stable Version](https://poser.pugx.org/laulamanapps/Izettle-api/v/stable)](https://packagist.org/packages/laulamanapps/izettle-api)
-[![License](https://poser.pugx.org/laulamanapps/Izettle-api/license)](https://packagist.org/packages/laulamanapps/izettle-api)
+[![GitHub Actions](https://github.com/Globy-App/zettle-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Globy-App/zettle-api/actions/workflows/ci.yml)
+[![Latest GitHub tag](https://img.shields.io/github/v/tag/Globy-App/zettle-api)](https://github.com/Globy-App/zettle-api/tags)
+[![License](https://img.shields.io/github/license/Globy-App/zettle-api)](https://github.com/Globy-App/zettle-api/blob/main/LICENSE)
 
 Installation
 ------------
 With [composer](http://packagist.org), add:
 
 ```bash
-$ composer require laulamanapps/izettle-api
+$ composer require globyapp/zettle-api
 ```
 
 Run Tests
@@ -31,8 +29,8 @@ Get yourself an access token. you'll need an `clientId` and `clientSecret` for t
 for performance benefits, it might be wise to store the access token in a cache like [Redis](https://redis.io/).
 ```php
 use GuzzleHttp\Client;
-use LauLamanApps\IzettleApi\GuzzleIzettleClient;
-use LauLamanApps\IzettleApi\IzettleClientFactory;
+use GlobyApp\ZettleApi\GuzzleIzettleClient;
+use GlobyApp\ZettleApi\IzettleClientFactory;
 
 $izettleClient = new GuzzleIzettleClient(new Client(), 'clientId', 'clientSecret');
 $accessToken = $izettleClient->getAccessTokenFromUserLogin('john.doe@example.com', 'password');
@@ -47,8 +45,8 @@ $library = $productClient->getLibrary();
 
 ```php
 use GuzzleHttp\Client;
-use LauLamanApps\IzettleApi\GuzzleIzettleClient;
-use LauLamanApps\IzettleApi\IzettleClientFactory;
+use GlobyApp\ZettleApi\GuzzleIzettleClient;
+use GlobyApp\ZettleApi\IzettleClientFactory;
 
 $accessToken = ...; //-- Get from cache
 

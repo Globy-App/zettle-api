@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Integration\Client;
+namespace GlobyApp\ZettleApi\Tests\Integration\Client;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\ImageCollection;
-use LauLamanApps\IzettleApi\API\Product\Category;
-use LauLamanApps\IzettleApi\API\Product\Discount;
-use LauLamanApps\IzettleApi\IzettleClientFactory;
+use GlobyApp\ZettleApi\API\ImageCollection;
+use GlobyApp\ZettleApi\API\Product\Category;
+use GlobyApp\ZettleApi\API\Product\Discount;
+use GlobyApp\ZettleApi\IzettleClientFactory;
 
 /**
  * @medium

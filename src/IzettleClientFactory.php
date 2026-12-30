@@ -2,26 +2,26 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi;
+namespace GlobyApp\ZettleApi;
 
-use LauLamanApps\IzettleApi\Client\Finance\AccountTransactionBuilder;
-use LauLamanApps\IzettleApi\Client\Finance\PayoutInfoBuilder;
-use LauLamanApps\IzettleApi\Client\FinanceClient;
-use LauLamanApps\IzettleApi\Client\ImageClient;
-use LauLamanApps\IzettleApi\Client\Product\CategoryBuilder;
-use LauLamanApps\IzettleApi\Client\Product\DiscountBuilder;
-use LauLamanApps\IzettleApi\Client\Product\LibraryBuilder;
-use LauLamanApps\IzettleApi\Client\Product\ProductBuilder as ProductProductBuilder;
-use LauLamanApps\IzettleApi\Client\Product\VariantBuilder;
-use LauLamanApps\IzettleApi\Client\ProductClient;
-use LauLamanApps\IzettleApi\Client\Purchase\CoordinatesBuilder;
-use LauLamanApps\IzettleApi\Client\Purchase\PaymentBuilder;
-use LauLamanApps\IzettleApi\Client\Purchase\ProductBuilder as PurchaseProductBuilder;
-use LauLamanApps\IzettleApi\Client\Purchase\PurchaseBuilder;
-use LauLamanApps\IzettleApi\Client\Purchase\PurchaseHistoryBuilder;
-use LauLamanApps\IzettleApi\Client\Purchase\VatBuilder;
-use LauLamanApps\IzettleApi\Client\PurchaseClient;
-use LauLamanApps\IzettleApi\Client\Universal\ImageBuilder;
+use GlobyApp\ZettleApi\Client\Finance\AccountTransactionBuilder;
+use GlobyApp\ZettleApi\Client\Finance\PayoutInfoBuilder;
+use GlobyApp\ZettleApi\Client\FinanceClient;
+use GlobyApp\ZettleApi\Client\ImageClient;
+use GlobyApp\ZettleApi\Client\Product\CategoryBuilder;
+use GlobyApp\ZettleApi\Client\Product\DiscountBuilder;
+use GlobyApp\ZettleApi\Client\Product\LibraryBuilder;
+use GlobyApp\ZettleApi\Client\Product\ProductBuilder as ProductProductBuilder;
+use GlobyApp\ZettleApi\Client\Product\VariantBuilder;
+use GlobyApp\ZettleApi\Client\ProductClient;
+use GlobyApp\ZettleApi\Client\Purchase\CoordinatesBuilder;
+use GlobyApp\ZettleApi\Client\Purchase\PaymentBuilder;
+use GlobyApp\ZettleApi\Client\Purchase\ProductBuilder as PurchaseProductBuilder;
+use GlobyApp\ZettleApi\Client\Purchase\PurchaseBuilder;
+use GlobyApp\ZettleApi\Client\Purchase\PurchaseHistoryBuilder;
+use GlobyApp\ZettleApi\Client\Purchase\VatBuilder;
+use GlobyApp\ZettleApi\Client\PurchaseClient;
+use GlobyApp\ZettleApi\Client\Universal\ImageBuilder;
 use Ramsey\Uuid\UuidInterface;
 
 final class IzettleClientFactory

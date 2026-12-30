@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\API;
+namespace GlobyApp\ZettleApi\API;
 
 final class Image
 {

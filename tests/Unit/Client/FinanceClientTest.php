@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\Finance\Enum\AccountTypeGroup;
-use LauLamanApps\IzettleApi\API\Finance\Enum\Periodicity;
-use LauLamanApps\IzettleApi\API\Finance\PayoutInfo;
-use LauLamanApps\IzettleApi\Client\Finance\AccountTransactionBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Finance\PayoutInfoBuilderInterface;
-use LauLamanApps\IzettleApi\Client\FinanceClient;
+use GlobyApp\ZettleApi\API\Finance\Enum\AccountTypeGroup;
+use GlobyApp\ZettleApi\API\Finance\Enum\Periodicity;
+use GlobyApp\ZettleApi\API\Finance\PayoutInfo;
+use GlobyApp\ZettleApi\Client\Finance\AccountTransactionBuilderInterface;
+use GlobyApp\ZettleApi\Client\Finance\PayoutInfoBuilderInterface;
+use GlobyApp\ZettleApi\Client\FinanceClient;
 use Mockery;
 use Mockery\MockInterface;
 use Money\Money;

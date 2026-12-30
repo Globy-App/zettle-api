@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Api\Prozduct;
+namespace GlobyApp\ZettleApi\Tests\Unit\Api\Prozduct;
 
-use LauLamanApps\IzettleApi\API\ImageCollection;
-use LauLamanApps\IzettleApi\API\Product\Discount;
-use LauLamanApps\IzettleApi\API\Product\DiscountCollection;
+use GlobyApp\ZettleApi\API\ImageCollection;
+use GlobyApp\ZettleApi\API\Product\Discount;
+use GlobyApp\ZettleApi\API\Product\DiscountCollection;
 use PHPUnit\Framework\TestCase;
 
 /**

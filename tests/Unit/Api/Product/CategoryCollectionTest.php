@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Api\Product;
+namespace GlobyApp\ZettleApi\Tests\Unit\Api\Product;
 
-use LauLamanApps\IzettleApi\API\Product\Category;
-use LauLamanApps\IzettleApi\API\Product\CategoryCollection;
+use GlobyApp\ZettleApi\API\Product\Category;
+use GlobyApp\ZettleApi\API\Product\CategoryCollection;
 use PHPUnit\Framework\TestCase;
 use Ramsey\Uuid\Uuid;
 

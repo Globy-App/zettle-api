@@ -1,8 +1,12 @@
 {
-  "name": "net-tools/zettle-api",
+  "name": "globyapp/zettle-api",
   "description": "Zettle by PayPal API PHP Client",
   "license": "MIT",
   "authors": [
+    {
+      "name": "Justin Ruiter",
+      "email": "globy@justinruiter.nl"
+    },
 	{
 		"name": "Pierre",
 		"email": "dev@nettools.ovh",
@@ -15,12 +19,12 @@
   ],
   "autoload": {
     "psr-4": {
-      "LauLamanApps\\IzettleApi\\": "src/"
+      "GlobyApp\\ZettleApi\\": "src/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "LauLamanApps\\IzettleApi\\Tests\\": "tests/"
+      "GlobyApp\\ZettleApi\\Tests\\": "tests/"
     }
   },
   "require": {
@@ -33,7 +37,8 @@
   "require-dev": {
     "phpunit/phpunit": "^9.5",
     "mockery/mockery": "^1.5",
-    "friendsofphp/php-cs-fixer": "^3.9"
+    "friendsofphp/php-cs-fixer": "^3.9",
+    "ext-simplexml": "*"
   },
   "scripts": {
     "test": "phpunit",

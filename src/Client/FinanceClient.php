@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client;
+namespace GlobyApp\ZettleApi\Client;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\Finance\AccountTransaction;
-use LauLamanApps\IzettleApi\API\Finance\Enum\AccountTypeGroup;
-use LauLamanApps\IzettleApi\API\Finance\PayoutInfo;
-use LauLamanApps\IzettleApi\Client\Finance\AccountTransactionBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Finance\AccountTransactionParser;
-use LauLamanApps\IzettleApi\Client\Finance\PayoutInfoBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Finance\PayoutInfoParser;
-use LauLamanApps\IzettleApi\IzettleClientInterface;
+use GlobyApp\ZettleApi\API\Finance\AccountTransaction;
+use GlobyApp\ZettleApi\API\Finance\Enum\AccountTypeGroup;
+use GlobyApp\ZettleApi\API\Finance\PayoutInfo;
+use GlobyApp\ZettleApi\Client\Finance\AccountTransactionBuilderInterface;
+use GlobyApp\ZettleApi\Client\Finance\AccountTransactionParser;
+use GlobyApp\ZettleApi\Client\Finance\PayoutInfoBuilderInterface;
+use GlobyApp\ZettleApi\Client\Finance\PayoutInfoParser;
+use GlobyApp\ZettleApi\IzettleClientInterface;
 use Money\Currency;
 use Money\Money;
 use Ramsey\Uuid\UuidInterface;

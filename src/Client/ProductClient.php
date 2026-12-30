@@ -2,22 +2,22 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client;
+namespace GlobyApp\ZettleApi\Client;
 
-use LauLamanApps\IzettleApi\API\Product\Category;
-use LauLamanApps\IzettleApi\API\Product\Discount;
-use LauLamanApps\IzettleApi\API\Product\Library;
-use LauLamanApps\IzettleApi\API\Product\Product;
-use LauLamanApps\IzettleApi\Client\Product\CategoryBuilder;
-use LauLamanApps\IzettleApi\Client\Product\CategoryBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Product\DiscountBuilder;
-use LauLamanApps\IzettleApi\Client\Product\DiscountBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Product\LibraryBuilder;
-use LauLamanApps\IzettleApi\Client\Product\LibraryBuilderInterface;
-use LauLamanApps\IzettleApi\Client\Product\ProductBuilder;
-use LauLamanApps\IzettleApi\Client\Product\ProductBuilderInterface;
-use LauLamanApps\IzettleApi\Exception\UnprocessableEntityException;
-use LauLamanApps\IzettleApi\IzettleClientInterface;
+use GlobyApp\ZettleApi\API\Product\Category;
+use GlobyApp\ZettleApi\API\Product\Discount;
+use GlobyApp\ZettleApi\API\Product\Library;
+use GlobyApp\ZettleApi\API\Product\Product;
+use GlobyApp\ZettleApi\Client\Product\CategoryBuilder;
+use GlobyApp\ZettleApi\Client\Product\CategoryBuilderInterface;
+use GlobyApp\ZettleApi\Client\Product\DiscountBuilder;
+use GlobyApp\ZettleApi\Client\Product\DiscountBuilderInterface;
+use GlobyApp\ZettleApi\Client\Product\LibraryBuilder;
+use GlobyApp\ZettleApi\Client\Product\LibraryBuilderInterface;
+use GlobyApp\ZettleApi\Client\Product\ProductBuilder;
+use GlobyApp\ZettleApi\Client\Product\ProductBuilderInterface;
+use GlobyApp\ZettleApi\Exception\UnprocessableEntityException;
+use GlobyApp\ZettleApi\IzettleClientInterface;
 use Ramsey\Uuid\UuidInterface;
 
 final class ProductClient

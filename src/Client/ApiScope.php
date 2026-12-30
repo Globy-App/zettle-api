@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client;
+namespace GlobyApp\ZettleApi\Client;
 
-use LauLamanApps\IzettleApi\Client\ApiScope\Rights;
+use GlobyApp\ZettleApi\Client\ApiScope\Rights;
 
 final class ApiScope
 {

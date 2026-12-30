@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Client\Product;
+namespace GlobyApp\ZettleApi\Tests\Unit\Client\Product;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\ImageCollection;
-use LauLamanApps\IzettleApi\API\Product\Discount;
-use LauLamanApps\IzettleApi\API\Product\DiscountCollection;
-use LauLamanApps\IzettleApi\Client\Product\DiscountBuilder;
-use LauLamanApps\IzettleApi\Client\Universal\ImageBuilderInterface;
+use GlobyApp\ZettleApi\API\ImageCollection;
+use GlobyApp\ZettleApi\API\Product\Discount;
+use GlobyApp\ZettleApi\API\Product\DiscountCollection;
+use GlobyApp\ZettleApi\Client\Product\DiscountBuilder;
+use GlobyApp\ZettleApi\Client\Universal\ImageBuilderInterface;
 use Mockery;
 use Money\Money;
 use PHPUnit\Framework\TestCase;

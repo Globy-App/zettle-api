@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Product;
+namespace GlobyApp\ZettleApi\Client\Product;
 
-use LauLamanApps\IzettleApi\API\Product\Variant;
-use LauLamanApps\IzettleApi\API\Product\VariantCollection;
+use GlobyApp\ZettleApi\API\Product\Variant;
+use GlobyApp\ZettleApi\API\Product\VariantCollection;
 use Money\Currency;
 use Money\Money;
 use Ramsey\Uuid\Uuid;

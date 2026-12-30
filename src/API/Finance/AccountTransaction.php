@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\API\Finance;
+namespace GlobyApp\ZettleApi\API\Finance;
 
 use DateTime;
-use LauLamanApps\IzettleApi\API\Finance\Enum\TransactionType;
+use GlobyApp\ZettleApi\API\Finance\Enum\TransactionType;
 use Ramsey\Uuid\UuidInterface;
 
 final class AccountTransaction

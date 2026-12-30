@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\API\Purchase;
+namespace GlobyApp\ZettleApi\API\Purchase;
 
-use LauLamanApps\IzettleApi\API\Image;
+use GlobyApp\ZettleApi\API\Image;
 use Money\Money;
 use Ramsey\Uuid\Uuid;
 use Ramsey\Uuid\UuidInterface;

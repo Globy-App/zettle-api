@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client;
+namespace GlobyApp\ZettleApi\Client;
 
-use LauLamanApps\IzettleApi\API\Image;
-use LauLamanApps\IzettleApi\Client\Image\ImageUploadRequestInterface;
-use LauLamanApps\IzettleApi\Client\Universal\ImageBuilderInterface;
-use LauLamanApps\IzettleApi\IzettleClientInterface;
+use GlobyApp\ZettleApi\API\Image;
+use GlobyApp\ZettleApi\Client\Image\ImageUploadRequestInterface;
+use GlobyApp\ZettleApi\Client\Universal\ImageBuilderInterface;
+use GlobyApp\ZettleApi\IzettleClientInterface;
 use Ramsey\Uuid\UuidInterface;
 
 final class ImageClient

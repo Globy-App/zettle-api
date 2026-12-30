@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Client\Universal;
+namespace GlobyApp\ZettleApi\Client\Universal;
 
 interface BuilderInterface
 {

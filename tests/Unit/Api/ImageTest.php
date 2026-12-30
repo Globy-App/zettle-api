@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace LauLamanApps\IzettleApi\Tests\Unit\Api;
+namespace GlobyApp\ZettleApi\Tests\Unit\Api;
 
-use LauLamanApps\IzettleApi\API\Image;
+use GlobyApp\ZettleApi\API\Image;
 use PHPUnit\Framework\TestCase;
 
 /**
